@@ -60,6 +60,59 @@ class ListingApiTests extends IntegrationTest {
 		assertThat((Integer) json(byTermAndLevel, "$.totalElements")).isEqualTo(1);
 	}
 
+	// Text searches match any word, so these use mine=true as a fresh owner to see only their own listings.
+
+	@Test
+	void searchToleratesTyposAndPartialWords() throws Exception {
+		TestUser owner = faculty();
+		String ml = createListing(owner, listingJson("Machine Learning for Crop Disease"));
+		createListing(owner, listingJson("Soil chemistry"));
+
+		var typos = getAs(owner, "/api/v1/listings?mine=true&q=machin lerning").andExpect(status().isOk());
+		assertThat((Integer) json(typos, "$.totalElements")).isEqualTo(1);
+		assertThat(json(typos, "$.items[0].id").toString()).isEqualTo(ml);
+
+		var partial = getAs(owner, "/api/v1/listings?mine=true&q=diseas");
+		assertThat((Integer) json(partial, "$.totalElements")).isEqualTo(1);
+
+		var unrelated = getAs(owner, "/api/v1/listings?mine=true&q=astrophysics");
+		assertThat((Integer) json(unrelated, "$.totalElements")).isZero();
+
+		// Too short for fuzzy matching: must appear as typed.
+		var shortWord = getAs(owner, "/api/v1/listings?mine=true&q=zq");
+		assertThat((Integer) json(shortWord, "$.totalElements")).isZero();
+	}
+
+	@Test
+	void searchMatchesAnyWordRankingMoreMatchesFirst() throws Exception {
+		TestUser owner = faculty();
+		String robot = createListing(owner, listingJson("Robot arm control"));
+		String vision = createListing(owner, listingJson("Vision science"));
+		String both = createListing(owner, listingJson("Robot vision systems"));
+		createListing(owner, listingJson("Soil chemistry"));
+
+		var results = getAs(owner, "/api/v1/listings?mine=true&q=robot vision").andExpect(status().isOk());
+		assertThat((Integer) json(results, "$.totalElements")).isEqualTo(3);
+		assertThat(json(results, "$.items[0].id").toString()).isEqualTo(both);
+		assertThat(json(results, "$.items[*].id").toString()).contains(robot).contains(vision);
+
+		// One word that matches nothing doesn't hide the listings the other word finds.
+		var oneMiss = getAs(owner, "/api/v1/listings?mine=true&q=robot astrophysics");
+		assertThat((Integer) json(oneMiss, "$.totalElements")).isEqualTo(2);
+	}
+
+	@Test
+	void searchRanksTitleMatchesFirst() throws Exception {
+		TestUser owner = faculty();
+		String inDescription = createListing(owner, listingJson("Lab helper")
+			.replace("Study things carefully.", "Help with robotics experiments."));
+		String inTitle = createListing(owner, listingJson("Robotics lab"));
+
+		var results = getAs(owner, "/api/v1/listings?mine=true&q=robotics").andExpect(status().isOk());
+		assertThat((Integer) json(results, "$.totalElements")).isEqualTo(2);
+		assertThat(json(results, "$.items[*].id").toString()).isEqualTo("[\"" + inTitle + "\",\"" + inDescription + "\"]");
+	}
+
 	@Test
 	void mineReturnsOwnedAndCoManagedListingsOnly() throws Exception {
 		TestUser owner = faculty();

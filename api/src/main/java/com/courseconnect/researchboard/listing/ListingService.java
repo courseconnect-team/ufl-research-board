@@ -10,6 +10,7 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 
 import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -52,10 +53,13 @@ public class ListingService {
 	@Transactional(readOnly = true)
 	public PageResponse<ListingResponse> search(CurrentUser me, String departmentId, String level, String term,
 			String q, boolean mine, Pageable pageable) {
+		String text = blankToNull(q);
+		// A search orders by relevance (in the specification), so drop the page's own sort.
+		Pageable paging = text == null ? pageable : PageRequest.of(pageable.getPageNumber(), pageable.getPageSize());
 		Page<Listing> page = listings.findAll(
-				ListingRepository.search(blankToNull(departmentId), blankToNull(level), blankToNull(term),
-						blankToNull(q), mine ? me.id() : null),
-				pageable);
+				ListingRepository.search(blankToNull(departmentId), blankToNull(level), blankToNull(term), text,
+						mine ? me.id() : null),
+				paging);
 		List<UUID> ids = page.getContent().stream().map(Listing::getId).toList();
 		if (ids.isEmpty()) {
 			return PageResponse.of(page, List.of());
