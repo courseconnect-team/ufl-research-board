@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import {
   Box,
   Button,
@@ -15,7 +16,6 @@ import AddIcon from '@mui/icons-material/Add';
 import toast from 'react-hot-toast';
 import { useDeleteListing, useMe } from '@/api/hooks';
 import type { Listing } from '@/api/types';
-import ApplicantsDialog from '@/components/listings/ApplicantsDialog';
 import ListingBrowser from '@/components/listings/ListingBrowser';
 import ListingFormDialog from '@/components/listings/ListingFormDialog';
 import RoleGate from '@/components/RoleGate';
@@ -25,7 +25,6 @@ export default function ManagePage() {
   const me = useMe();
   const del = useDeleteListing();
   const [form, setForm] = useState<{ open: boolean; listing: Listing | null }>({ open: false, listing: null });
-  const [applicantsFor, setApplicantsFor] = useState<Listing | null>(null);
   const [deleting, setDeleting] = useState<Listing | null>(null);
 
   const canDelete = (l: Listing) => me.data?.role === 'ADMIN' || l.owner.id === me.data?.id;
@@ -66,7 +65,7 @@ export default function ManagePage() {
         emptyAction={postButton}
         cardActions={(l) => (
           <Box sx={{ display: 'flex', gap: 0.5 }}>
-            <Button size="small" onClick={() => setApplicantsFor(l)}>
+            <Button size="small" component={Link} href={`/manage/${l.id}/applicants`}>
               Applicants
             </Button>
             <Button size="small" onClick={() => setForm({ open: true, listing: l })}>
@@ -82,7 +81,6 @@ export default function ManagePage() {
       />
 
       <ListingFormDialog open={form.open} listing={form.listing} onClose={() => setForm({ open: false, listing: null })} />
-      <ApplicantsDialog listing={applicantsFor} onClose={() => setApplicantsFor(null)} />
 
       <Dialog open={!!deleting} onClose={() => setDeleting(null)}>
         <DialogTitle>Delete this position?</DialogTitle>
