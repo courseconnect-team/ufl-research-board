@@ -175,7 +175,7 @@ If health isn't UP, read the logs: `gcloud run services logs read research-board
 
 ## 6. Connect the two
 
-> **Done on 2026-12-15.** Site: `https://research-board-ten.vercel.app`. It's set as `CORS_ALLOWED_ORIGINS` on the API and added to Firebase's authorized domains (with `localhost`).
+> **Done on 2026-12-15.** Site: `https://ufl-research-board.vercel.app` (was `research-board-ten.vercel.app`; switched on 2026-12-22). It's set as `CORS_ALLOWED_ORIGINS` on the API and added to Firebase's authorized domains (with `localhost`).
 
 ```bash
 WEB_URL=https://research-board.vercel.app     # your actual Vercel production URL
