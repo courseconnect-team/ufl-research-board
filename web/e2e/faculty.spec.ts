@@ -75,13 +75,18 @@ test('faculty sign-up waits for admin approval, then posts and reviews applicant
   // 5. Faculty reviews and approves (the API emails the student).
   await faculty.reload();
   await expect(card(faculty, title)).toContainText('1 applicant');
-  await card(faculty, title).getByRole('button', { name: 'Applicants' }).click();
-  const applicants = faculty.getByRole('dialog');
-  await applicants.getByText('Alan Turing').click();
-  await expect(applicants.getByText('I built a line-following robot.')).toBeVisible();
-  await applicants.getByRole('button', { name: 'Approve' }).click();
+  await card(faculty, title).getByRole('link', { name: 'Applicants' }).click();
+  await expect(faculty).toHaveURL(/\/manage\/[^/]+\/applicants$/);
+  await expect(faculty.getByRole('heading', { name: title })).toBeVisible();
+  const applicantRow = faculty.getByRole('row').filter({ hasText: 'Alan Turing' });
+  await applicantRow.getByRole('button', { name: 'Review Alan Turing' }).click();
+  const review = faculty.getByRole('dialog');
+  await expect(review.getByText('I built a line-following robot.')).toBeVisible();
+  await review.getByRole('button', { name: 'Approve' }).click();
   await expect(faculty.getByText("Approved Alan Turing. They'll get an email.")).toBeVisible();
-  await expect(applicants.getByText('Approved', { exact: true })).toBeVisible();
+  await expect(review.getByText('Approved', { exact: true })).toBeVisible();
+  await review.getByRole('button', { name: 'Close' }).click();
+  await expect(applicantRow.getByText('Approved', { exact: true })).toBeVisible();
 
   // 6. The student sees the decision.
   await student.getByRole('link', { name: 'My applications' }).click();

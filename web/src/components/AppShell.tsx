@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   AppBar,
-  Badge,
   Box,
   Button,
   CircularProgress,
@@ -28,6 +27,7 @@ import type { Role } from '@/api/types';
 import { brand } from '@/theme/theme';
 import { titleCase } from '@/lib/format';
 import FacultyRequestBanner from './FacultyRequestBanner';
+import PulsingDotBadge from './PulsingDotBadge';
 import FacultyRequestDialog from './FacultyRequestDialog';
 
 type NavItem = { href: string; label: string; roles: Role[] };
@@ -111,13 +111,28 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
             </Typography>
           </Box>
 
-          <Box component="nav" sx={{ display: 'flex', gap: 0.5, flexGrow: 1, overflowX: 'auto' }}>
+          <Box
+            component="nav"
+            sx={{
+              display: 'flex',
+              gap: 0.5,
+              flexGrow: 1,
+              // Scrolling clips anything poking out (like the Admin dot's pulse), so only
+              // scroll on narrow screens, where the links might not fit.
+              overflowX: { xs: 'auto', md: 'visible' },
+              py: { xs: 1, md: 0 },
+            }}
+          >
             {NAV.filter((n) => role && n.roles.includes(role)).map((n) => {
               const label =
-                n.label === 'Admin' && pending.data?.pending ? (
-                  <Badge color="secondary" badgeContent={pending.data.pending} sx={{ pr: 1.5 }}>
+                n.label === 'Admin' ? (
+                  <PulsingDotBadge
+                    show={!!pending.data?.pending}
+                    ringColor={isActive(n.href) ? brand.tint : '#fff'}
+                    aria-label={`Admin, ${pending.data?.pending} pending`}
+                  >
                     Admin
-                  </Badge>
+                  </PulsingDotBadge>
                 ) : (
                   n.label
                 );
@@ -174,7 +189,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         </Toolbar>
       </AppBar>
 
-      <Container maxWidth="lg" sx={{ py: 4 }}>
+      <Container maxWidth="xl" sx={{ py: 4 }}>
         <FacultyRequestBanner />
         {children}
       </Container>

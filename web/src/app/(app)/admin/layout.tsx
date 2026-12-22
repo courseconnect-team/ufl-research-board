@@ -2,10 +2,11 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Badge, Box, Tab, Tabs, Typography } from '@mui/material';
+import { Box, Tab, Tabs, Typography } from '@mui/material';
 import { usePendingFacultyCount } from '@/api/hooks';
+import PulsingDotBadge from '@/components/PulsingDotBadge';
 import RoleGate from '@/components/RoleGate';
-import { brand } from '@/theme/theme';
+import theme, { brand } from '@/theme/theme';
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -23,10 +24,16 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             value="/admin/faculty-requests"
             component={Link}
             href="/admin/faculty-requests"
+            // Tabs clip their overflow; leave room inside for the dot's pulse.
+            sx={{ pr: 3.5 }}
             label={
-              <Badge color="secondary" badgeContent={pending.data?.pending ?? 0} sx={{ pr: 1.5 }}>
+              <PulsingDotBadge
+                show={!!pending.data?.pending}
+                ringColor={theme.palette.background.default}
+                aria-label={`Faculty requests, ${pending.data?.pending} pending`}
+              >
                 Faculty requests
-              </Badge>
+              </PulsingDotBadge>
             }
           />
           <Tab value="/admin/users" component={Link} href="/admin/users" label="Users" />
