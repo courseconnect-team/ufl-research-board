@@ -1,0 +1,130 @@
+{
+  "_comment": "Made-up data for local testing. Read by scripts/seed-emulator.mjs (./dev.sh --emulator) and by SampleDataSeeder (./dev.sh, dev database only). Faculty use plus-addresses of the CourseConnect Gmail inbox, so they can be signed up for and their mail is readable there; students use example.com, which never receives mail. deadlineDays is relative to today; terms index the upcoming terms (0 = current).",
+  "faculty": [
+    { "firstName": "Priya", "lastName": "Raman", "email": "courseconnect.team+priya.raman@gmail.com", "departmentId": "cise", "title": "Associate Professor" },
+    { "firstName": "Marcus", "lastName": "Oyelaran", "email": "courseconnect.team+marcus.oyelaran@gmail.com", "departmentId": "ece", "title": "Assistant Professor" },
+    { "firstName": "Elena", "lastName": "Vasquez", "email": "courseconnect.team+elena.vasquez@gmail.com", "departmentId": "bme", "title": "Professor" },
+    { "firstName": "Tomas", "lastName": "Lindqvist", "email": "courseconnect.team+tomas.lindqvist@gmail.com", "departmentId": "mae", "title": "Assistant Professor" },
+    { "firstName": "Grace", "lastName": "Okafor", "email": "courseconnect.team+grace.okafor@gmail.com", "departmentId": "ees", "title": "Research Scientist" }
+  ],
+  "pendingFaculty": {
+    "firstName": "Hannah", "lastName": "Brightwater", "email": "courseconnect.team+hannah.brightwater@gmail.com", "departmentId": "cheme",
+    "title": "Lecturer", "note": "Starting a polymer recycling lab in the spring."
+  },
+  "students": [
+    { "firstName": "Alex", "lastName": "Chen", "email": "alex.chen@example.com", "departmentId": "cise", "degree": "BS Computer Science", "gpa": 3.8, "graduationDate": "2027-05-05" },
+    { "firstName": "Jordan", "lastName": "Patel", "email": "jordan.patel@example.com", "departmentId": "ece", "degree": "BS Electrical Engineering", "gpa": 3.5, "graduationDate": "2028-05-04" },
+    { "firstName": "Sam", "lastName": "Rivera", "email": "sam.rivera@example.com", "departmentId": "bme", "degree": "BS Biomedical Engineering", "gpa": 3.9, "graduationDate": "2027-12-15" },
+    { "firstName": "Taylor", "lastName": "Nguyen", "email": "taylor.nguyen@example.com", "departmentId": "mae", "degree": "BS Aerospace Engineering", "gpa": 3.2, "graduationDate": "2028-05-04" },
+    { "firstName": "Morgan", "lastName": "Smith", "email": "morgan.smith@example.com", "departmentId": "cise", "degree": "MS Computer Science", "gpa": 3.7, "graduationDate": "2027-05-05" },
+    { "firstName": "Riley", "lastName": "Johnson", "email": "riley.johnson@example.com", "departmentId": "ees", "degree": "BS Environmental Engineering", "gpa": 3.4, "graduationDate": "2029-05-03" },
+    { "firstName": "Casey", "lastName": "Kim", "email": "casey.kim@example.com", "departmentId": "ise", "degree": "BS Industrial Engineering", "gpa": 3.6, "graduationDate": "2028-12-14" },
+    { "firstName": "Jamie", "lastName": "Alvarez", "email": "jamie.alvarez@example.com", "departmentId": "cise", "degree": "BS Computer Engineering", "gpa": 2.9, "graduationDate": "2028-05-04" }
+  ],
+  "listings": [
+    {
+      "owner": 0, "coFaculty": [1], "title": "Machine Learning for Crop Disease Detection", "departmentId": "cise",
+      "natureOfJob": "Research Assistant", "compensation": "$15/hour", "hoursPerWeek": "10-15", "deadlineDays": 21,
+      "terms": [0, 2], "studentLevels": ["Junior", "Senior", "Graduate"],
+      "description": "Train and evaluate image models that spot early signs of disease in leaf photos taken by farmers on their phones. You will clean a labelled dataset of about 40,000 images, run experiments on the lab GPU cluster, and help write up results.",
+      "prerequisites": "Python; one course in machine learning or statistics.",
+      "applicationRequirements": "Resume and a short note about any ML project you have done."
+    },
+    {
+      "owner": 0, "title": "Accessible Interfaces for Screen Reader Users", "departmentId": "cise",
+      "natureOfJob": "Research Assistant", "compensation": "3 credits (independent study)", "hoursPerWeek": "9", "deadlineDays": 35,
+      "terms": [1], "studentLevels": ["Sophomore", "Junior", "Senior"],
+      "description": "Run usability sessions with blind and low-vision participants and prototype web components that work better with screen readers.",
+      "prerequisites": "Some HTML/CSS and JavaScript."
+    },
+    {
+      "owner": 1, "title": "Low-Power Sensor Networks for Smart Buildings", "departmentId": "ece",
+      "natureOfJob": "Lab Assistant", "compensation": "$14/hour", "hoursPerWeek": "12", "deadlineDays": 14,
+      "terms": [0], "studentLevels": ["Junior", "Senior"],
+      "description": "Assemble and test battery-powered sensor boards, write firmware for data collection, and help deploy a 50-node test network in the engineering building.",
+      "prerequisites": "EEL 3701 or equivalent; comfortable with a soldering iron.",
+      "website": "https://example.com/sensor-lab"
+    },
+    {
+      "owner": 1, "title": "FPGA Acceleration of Signal Processing", "departmentId": "ece",
+      "natureOfJob": "Research Assistant", "compensation": "Unpaid (course credit available)", "hoursPerWeek": "8-10", "deadlineDays": 5,
+      "terms": [0, 1], "studentLevels": ["Senior", "Graduate"],
+      "description": "Port audio filtering pipelines to FPGA and measure the speed-up against a CPU baseline.",
+      "prerequisites": "Verilog or VHDL."
+    },
+    {
+      "owner": 2, "title": "Tissue Engineering: 3D-Printed Scaffolds", "departmentId": "bme",
+      "natureOfJob": "Lab Assistant", "compensation": "$15/hour", "hoursPerWeek": "10", "deadlineDays": 28,
+      "terms": [0, 1, 2], "studentLevels": ["Sophomore", "Junior", "Senior"],
+      "description": "Prepare hydrogel scaffolds on the lab bioprinter, culture cells on them and image the results. Lab safety training is provided before you start.",
+      "applicationRequirements": "Must complete the lab safety course in your first week."
+    },
+    {
+      "owner": 2, "title": "Wearable Gait Analysis Data Study", "departmentId": "bme",
+      "natureOfJob": "Data Analysis", "compensation": "$13/hour", "hoursPerWeek": "6-8", "deadlineDays": 42,
+      "terms": [1], "studentLevels": ["Freshman", "Sophomore", "Junior"],
+      "description": "Clean and analyze accelerometer data from a 200-person walking study and build dashboards for the clinical team.",
+      "prerequisites": "Excel or Python; statistics coursework is a plus."
+    },
+    {
+      "owner": 3, "title": "Drone Swarm Path Planning", "departmentId": "mae",
+      "natureOfJob": "Research Assistant", "compensation": "$16/hour", "hoursPerWeek": "15", "deadlineDays": 18,
+      "terms": [0, 2], "studentLevels": ["Junior", "Senior", "Graduate"],
+      "description": "Develop and simulate path planning for groups of quadcopters, then test the best algorithms on real drones in the flight cage.",
+      "prerequisites": "Dynamics; MATLAB or Python."
+    },
+    {
+      "owner": 3, "title": "Wind Tunnel Testing Technician", "departmentId": "mae",
+      "natureOfJob": "Lab Assistant", "compensation": "$13.50/hour", "hoursPerWeek": "10", "deadlineDays": -3,
+      "terms": [0], "studentLevels": ["Sophomore", "Junior", "Senior"],
+      "description": "Set up models, run test sessions and log measurements for the subsonic wind tunnel. (Applications for this one have closed.)"
+    },
+    {
+      "owner": 4, "title": "Coastal Water Quality Field Sampling", "departmentId": "ees",
+      "natureOfJob": "Field Work", "compensation": "$14/hour plus travel", "hoursPerWeek": "10-20", "deadlineDays": 25,
+      "terms": [1], "studentLevels": ["Freshman", "Sophomore", "Junior", "Senior"],
+      "description": "Join monthly sampling trips along the Gulf coast, run nutrient tests back in the lab and keep the sample database up to date.",
+      "applicationRequirements": "Valid driver's license; able to work outdoors for a full day."
+    },
+    {
+      "owner": 4, "coFaculty": [2], "title": "Microplastics in Freshwater Springs", "departmentId": "ees",
+      "natureOfJob": "Research Assistant", "compensation": "3 credits", "hoursPerWeek": "9", "deadlineDays": 60,
+      "terms": [2], "studentLevels": ["Junior", "Senior", "Graduate"],
+      "description": "Filter and count microplastic particles from spring water samples and compare them across sites and seasons."
+    },
+    {
+      "owner": 0, "title": "Teaching Assistant: Intro to Programming Lab", "departmentId": "cise",
+      "natureOfJob": "Teaching Assistant", "compensation": "$12/hour", "hoursPerWeek": "6", "deadlineDays": 10,
+      "terms": [0], "studentLevels": ["Sophomore", "Junior", "Senior"],
+      "description": "Help students during weekly programming labs and hold one office hour a week.",
+      "prerequisites": "A or B+ in COP 3502."
+    }
+  ],
+  "qualifications": [
+    "I have built several Python projects for class and on my own, including a small image classifier.",
+    "I worked in a campus makerspace for two semesters and am comfortable with lab equipment and safety rules.",
+    "I am very detail-oriented and have used Excel and pandas to clean messy datasets for a club.",
+    "I have taken the related coursework and I am excited to get hands-on research experience before grad school."
+  ],
+  "applications": [
+    { "student": 0, "listing": 0, "status": "PENDING" },
+    { "student": 4, "listing": 0, "status": "APPROVED" },
+    { "student": 7, "listing": 0, "status": "DENIED" },
+    { "student": 1, "listing": 0, "status": "PENDING" },
+    { "student": 0, "listing": 1, "status": "PENDING" },
+    { "student": 6, "listing": 1, "status": "APPROVED" },
+    { "student": 1, "listing": 2, "status": "PENDING" },
+    { "student": 3, "listing": 2, "status": "DENIED" },
+    { "student": 1, "listing": 3, "status": "APPROVED" },
+    { "student": 2, "listing": 4, "status": "PENDING" },
+    { "student": 6, "listing": 4, "status": "PENDING" },
+    { "student": 5, "listing": 4, "status": "DENIED" },
+    { "student": 2, "listing": 5, "status": "APPROVED" },
+    { "student": 3, "listing": 6, "status": "PENDING" },
+    { "student": 4, "listing": 6, "status": "PENDING" },
+    { "student": 5, "listing": 8, "status": "PENDING" },
+    { "student": 2, "listing": 8, "status": "APPROVED" },
+    { "student": 7, "listing": 10, "status": "PENDING" },
+    { "student": 0, "listing": 10, "status": "APPROVED" }
+  ]
+}

@@ -88,6 +88,11 @@ public abstract class IntegrationTest {
 		return user;
 	}
 
+	/** A sign-in for any uid and email, without creating its row first. */
+	protected static TestUser signIn(String uid, String email, boolean emailVerified) {
+		return new TestUser(uid, email, TestAuthConfiguration.token(uid, email, emailVerified, "Test User"));
+	}
+
 	protected String role(TestUser user) {
 		return jdbc.queryForObject("select role from app_user where firebase_uid = ?", String.class, user.uid());
 	}

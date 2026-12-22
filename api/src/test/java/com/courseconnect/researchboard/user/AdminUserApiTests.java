@@ -28,6 +28,23 @@ class AdminUserApiTests extends IntegrationTest {
 	}
 
 	@Test
+	void userSearchToleratesTypos() throws Exception {
+		TestUser admin = admin();
+		TestUser target = student();
+		jdbc.update("update app_user set first_name = 'Quillon', last_name = 'Brambleworth' where firebase_uid = ?",
+				target.uid());
+
+		getAs(admin, "/api/v1/admin/users?q=brambelworth")
+			.andExpect(status().isOk())
+			.andExpect(jsonPath("$.totalElements").value(1))
+			.andExpect(jsonPath("$.items[0].email").value(target.email()));
+		getAs(admin, "/api/v1/admin/users?q=quilon bramble")
+			.andExpect(jsonPath("$.totalElements").value(1));
+		getAs(admin, "/api/v1/admin/users?q=zzyzx")
+			.andExpect(jsonPath("$.totalElements").value(0));
+	}
+
+	@Test
 	void adminsCannotChangeTheirOwnRole() throws Exception {
 		TestUser admin = admin();
 		String id = json(getAs(admin, "/api/v1/me"), "$.id");

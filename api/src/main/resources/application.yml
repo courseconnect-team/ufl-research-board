@@ -48,6 +48,9 @@ app:
   bootstrap-admin-email: ${BOOTSTRAP_ADMIN_EMAIL:}
   mail:
     from: ${MAIL_FROM:no-reply@research-board.local}
+  # Inserts the made-up positions in sample-data.json on startup. Only ever
+  # set by ./dev.sh, and refused for any database but research_board_dev.
+  seed-sample-data: ${SEED_SAMPLE_DATA:false}
 
 management:
   health:

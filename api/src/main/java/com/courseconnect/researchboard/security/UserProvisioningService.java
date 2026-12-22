@@ -23,11 +23,14 @@ public class UserProvisioningService {
 
 	private final AppUserRepository users;
 	private final String bootstrapAdminEmail;
+	private final boolean sampleData;
 
 	public UserProvisioningService(AppUserRepository users,
-			@Value("${app.bootstrap-admin-email:}") String bootstrapAdminEmail) {
+			@Value("${app.bootstrap-admin-email:}") String bootstrapAdminEmail,
+			@Value("${app.seed-sample-data:false}") boolean sampleData) {
 		this.users = users;
 		this.bootstrapAdminEmail = bootstrapAdminEmail.trim();
+		this.sampleData = sampleData;
 	}
 
 	@Transactional
@@ -41,6 +44,11 @@ public class UserProvisioningService {
 		AppUser user = users.findByFirebaseUid(uid).orElseGet(() -> {
 			String[] name = splitName(jwt.getClaimAsString("name"));
 			users.insertIfAbsent(uid, email, name[0], name[1]);
+			// Dev only: signing up with a sample account's email takes that account over.
+			if (sampleData && users.findByFirebaseUid(uid).isEmpty()
+					&& users.claimSampleAccount(uid, email) == 1) {
+				log.info("Linked sample account {} to its new sign-in", email);
+			}
 			return users.findByFirebaseUid(uid).orElseThrow(() -> new InvalidBearerTokenException(
 					"This email is already linked to another account"));
 		});

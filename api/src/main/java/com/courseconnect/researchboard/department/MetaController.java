@@ -20,7 +20,7 @@ public class MetaController {
 	public static final List<String> NATURE_OF_JOB = List.of("Research Assistant", "Lab Assistant",
 			"Teaching Assistant", "Field Work", "Data Analysis", "Other");
 
-	private static final int TERMS_AHEAD = 6;
+	public static final int TERMS_AHEAD = 6;
 
 	private final DepartmentRepository departments;
 	private final Clock clock;
@@ -52,7 +52,7 @@ public class MetaController {
 	 * The current term and the ones after it, e.g. "Spring 2027", "Summer 2027".
 	 * Replaces the hard-coded TERMS list that had to be edited every year.
 	 */
-	static List<String> upcomingTerms(LocalDate today, int count) {
+	public static List<String> upcomingTerms(LocalDate today, int count) {
 		String[] seasons = { "Spring", "Summer", "Fall" };
 		int month = today.getMonthValue();
 		int season = month <= 4 ? 0 : month <= 7 ? 1 : 2;

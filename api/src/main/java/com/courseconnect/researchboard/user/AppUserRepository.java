@@ -36,13 +36,29 @@ public interface AppUserRepository extends JpaRepository<AppUser, UUID> {
 	void insertIfAbsent(@Param("uid") String firebaseUid, @Param("email") String email,
 			@Param("firstName") String firstName, @Param("lastName") String lastName);
 
+	/**
+	 * Links a sample-data row (see SampleDataSeeder) to the Firebase account that
+	 * signed up with its email. Returns how many rows it linked: 0 or 1.
+	 */
+	@Modifying(clearAutomatically = true)
+	@Query(value = """
+			update app_user set firebase_uid = :uid, updated_at = now()
+			where email = :email and firebase_uid like 'sample-data:%'
+			""", nativeQuery = true)
+	int claimSampleAccount(@Param("uid") String firebaseUid, @Param("email") String email);
+
+	/** Admin user search: name or email, exactly or nearly (typos, via pg_trgm, for 3+ characters). */
 	@Query("""
 			select u from AppUser u
 			where (:role is null or u.role = :role)
 			  and (:q is null
 			       or lower(u.email) like lower(concat('%', cast(:q as string), '%'))
 			       or lower(concat(coalesce(u.firstName, ''), ' ', coalesce(u.lastName, '')))
-			          like lower(concat('%', cast(:q as string), '%')))
+			          like lower(concat('%', cast(:q as string), '%'))
+			       or (length(cast(:q as string)) >= 3
+			           and function('word_similarity', lower(cast(:q as string)),
+			                   lower(concat(coalesce(u.firstName, ''), ' ', coalesce(u.lastName, ''), ' ', u.email)))
+			               >= 0.5))
 			""")
 	Page<AppUser> search(@Param("q") String q, @Param("role") Role role, Pageable pageable);
 

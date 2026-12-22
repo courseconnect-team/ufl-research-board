@@ -23,6 +23,12 @@ import jakarta.persistence.Table;
 @Table(name = "app_user")
 public class AppUser {
 
+	/**
+	 * Firebase uid prefix of the made-up accounts SampleDataSeeder adds to the dev
+	 * database. No real Firebase uid looks like this.
+	 */
+	public static final String SAMPLE_UID_PREFIX = "sample-data:";
+
 	@Id
 	private UUID id;
 
