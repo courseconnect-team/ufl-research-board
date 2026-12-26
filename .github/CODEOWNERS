@@ -1,0 +1,31 @@
+# Paths that need a careful look before merging. The last matching line wins.
+# A code owner review isn't required yet: with one maintainer, GitHub wouldn't
+# let them approve their own PRs. Turn it on when a second reviewer joins.
+
+# Decides what passes
+/.github/                      @MrinallU
+/.claude/                      @MrinallU
+/CLAUDE.md                     @MrinallU
+/REVIEW.md                     @MrinallU
+/scripts/check.sh              @MrinallU
+/web/playwright.config.ts      @MrinallU
+/web/e2e/faculty.spec.ts       @MrinallU
+/web/e2e/student.spec.ts       @MrinallU
+
+# Can't be undone once deployed
+/api/src/main/resources/db/migration/  @MrinallU
+
+# Sign-in and roles
+/api/src/main/java/com/courseconnect/researchboard/security/  @MrinallU
+/web/src/auth/                 @MrinallU
+
+# Production config, and what gets built and shipped
+/api/src/main/resources/application.yml  @MrinallU
+/web/.env.production           @MrinallU
+/api/Dockerfile                @MrinallU
+/api/build.gradle.kts          @MrinallU
+/web/package.json              @MrinallU
+/web/package-lock.json         @MrinallU
+
+# Reads production secrets and can send real email
+/dev.sh                        @MrinallU
