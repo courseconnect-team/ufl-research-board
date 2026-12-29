@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Controller, useForm } from 'react-hook-form';
 import {
   Alert,
@@ -17,9 +17,10 @@ import {
   TextField,
 } from '@mui/material';
 import toast from 'react-hot-toast';
-import { useDepartments, useMe, useOptions, useSaveListing } from '@/api/hooks';
+import { ImageSaveError, useDepartments, useMe, useOptions, useSaveListing } from '@/api/hooks';
 import type { Listing, ListingInput } from '@/api/types';
-import { applyServerErrors } from '@/lib/formErrors';
+import { applyServerErrors, errorCode } from '@/lib/formErrors';
+import ListingImageField, { useImageChoice } from './ListingImageField';
 
 type FormValues = Omit<ListingInput, 'facultyMemberEmails'> & { facultyMemberEmails: string };
 
@@ -64,6 +65,29 @@ function toForm(l: Listing | null, defaults: Partial<FormValues>): FormValues {
   };
 }
 
+function toInput(values: FormValues): ListingInput {
+  return {
+    ...values,
+    facultyMemberEmails: values.facultyMemberEmails
+      .split(/[,\s]+/)
+      .map((e) => e.trim())
+      .filter(Boolean),
+  };
+}
+
+const sameText = (a: ListingInput, b: ListingInput) =>
+  FIELDS.every((f) => JSON.stringify(a[f]) === JSON.stringify(b[f]));
+
+/** The listing's text as this form last loaded or saved it. */
+type SavedText = { id: string; version?: number; input: ListingInput; byThisForm: boolean };
+
+function imageErrorMessage(err: ImageSaveError, textSaved: boolean): string {
+  const start = textSaved ? "Your position was saved, but the image wasn't." : "The image wasn't changed.";
+  // Errors with a code are the API's own, written for people to read.
+  const reason = errorCode(err.reason) ? (err.reason as Error).message : 'Please try again.';
+  return `${start} ${reason}`;
+}
+
 /** Create (listing = null) or edit a listing. */
 export default function ListingFormDialog({
   open,
@@ -78,41 +102,65 @@ export default function ListingFormDialog({
   const departments = useDepartments();
   const options = useOptions();
   const save = useSaveListing();
+  const image = useImageChoice();
   const [error, setError] = useState('');
+  const errorRef = useRef<HTMLDivElement>(null);
+  // Held here rather than read from `listing`, so refreshed data behind the
+  // form can't swap in a newer version and hide someone else's edit.
+  const [saved, setSaved] = useState<SavedText | null>(null);
   const form = useForm<FormValues>({ defaultValues: toForm(null, {}) });
   const { register, control, formState: { errors } } = form;
 
   useEffect(() => {
+    image.reset(listing?.imageId ?? null);
+    setSaved(null);
     if (!open) return;
     const name = [me.data?.firstName, me.data?.lastName].filter(Boolean).join(' ');
-    form.reset(
-      toForm(listing, {
-        departmentId: me.data?.departmentId ?? '',
-        facultyContact: name ? `${name} (${me.data?.email})` : me.data?.email ?? '',
-      })
-    );
+    const values = toForm(listing, {
+      departmentId: me.data?.departmentId ?? '',
+      facultyContact: name ? `${name} (${me.data?.email})` : me.data?.email ?? '',
+    });
+    form.reset(values);
+    if (listing) setSaved({ id: listing.id, version: listing.version, input: toInput(values), byThisForm: false });
     setError('');
     // eslint-disable-next-line react-hooks/exhaustive-deps -- reset only when (re)opened
   }, [open, listing?.id]);
+
+  // The message is at the top of a long form, and Save is at the bottom.
+  useEffect(() => {
+    if (error) errorRef.current?.scrollIntoView({ block: 'nearest' });
+  }, [error]);
 
   // Keep a listing's existing (maybe past) terms selectable when editing.
   const termOptions = Array.from(new Set([...(listing?.terms ?? []), ...(options.data?.terms ?? [])]));
 
   const onSubmit = form.handleSubmit(async (values) => {
+    if (image.preparing) return;
     setError('');
-    const input: ListingInput = {
-      ...values,
-      facultyMemberEmails: values.facultyMemberEmails
-        .split(/[,\s]+/)
-        .map((e) => e.trim())
-        .filter(Boolean),
-    };
+    const input = toInput(values);
+    const textChanged = !saved || !sameText(input, saved.input);
+    if (!textChanged && image.change.kind === 'keep' && !saved.byThisForm) {
+      onClose();
+      return;
+    }
     try {
-      await save.mutateAsync({ id: listing?.id, input });
+      await save.mutateAsync({
+        id: saved?.id,
+        text: textChanged ? { ...input, version: saved?.version } : undefined,
+        image: image.change,
+        onTextSaved: (l) => setSaved({ id: l.id, version: l.version, input, byThisForm: true }),
+      });
       toast.success(listing ? 'Position updated.' : 'Position posted.');
       onClose();
     } catch (err) {
-      setError(applyServerErrors(err, form.setError, FIELDS));
+      if (err instanceof ImageSaveError) {
+        image.saveFailed();
+        setError(imageErrorMessage(err, textChanged || !!saved?.byThisForm));
+      } else if (errorCode(err) === 'listing-changed') {
+        setError('Someone else changed this listing. Reload to see their changes');
+      } else {
+        setError(applyServerErrors(err, form.setError, FIELDS));
+      }
     }
   });
 
@@ -153,10 +201,10 @@ export default function ListingFormDialog({
   return (
     <Dialog open={open} onClose={save.isPending ? undefined : onClose} fullWidth maxWidth="md" scroll="paper">
       <form onSubmit={onSubmit} noValidate>
-        <DialogTitle>{listing ? 'Edit position' : 'Post a research position'}</DialogTitle>
+        <DialogTitle>{saved ? 'Edit position' : 'Post a research position'}</DialogTitle>
         <DialogContent dividers>
           <Stack spacing={2}>
-            {error && <Alert severity="error">{error}</Alert>}
+            {error && <Alert ref={errorRef} severity="error">{error}</Alert>}
             <TextField label="Title" {...register('title', required('Title is required.'))} {...text('title')} />
             <TextField
               label="Description"
@@ -165,6 +213,7 @@ export default function ListingFormDialog({
               {...register('description', required('Description is required.'))}
               {...text('description')}
             />
+            <ListingImageField image={image} disabled={save.isPending} />
             <Box sx={{ display: 'grid', gap: 2, gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr' } }}>
               <Controller
                 name="departmentId"
@@ -254,8 +303,8 @@ export default function ListingFormDialog({
           <Button onClick={onClose} disabled={save.isPending}>
             Cancel
           </Button>
-          <Button type="submit" variant="contained" disabled={save.isPending}>
-            {save.isPending ? 'Saving…' : listing ? 'Save changes' : 'Post position'}
+          <Button type="submit" variant="contained" disabled={save.isPending || image.preparing}>
+            {save.isPending ? 'Saving…' : saved ? 'Save changes' : 'Post position'}
           </Button>
         </DialogActions>
       </form>

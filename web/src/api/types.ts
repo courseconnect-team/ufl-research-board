@@ -62,6 +62,10 @@ export type Listing = {
     submittedAt: string;
   } | null;
   canManage: boolean;
+  /** The API may be older than the website during a release, so these can be missing. */
+  imageId?: string | null;
+  /** Goes up with each text save, never with an image change. */
+  version?: number;
   createdAt: string;
   updatedAt: string;
 };
@@ -83,6 +87,9 @@ export type ListingInput = {
   website: string;
   facultyMemberEmails: string[];
 };
+
+/** What saving the listing form does to its image. */
+export type ImageChange = { kind: 'keep' } | { kind: 'remove' } | { kind: 'new'; blob: Blob };
 
 export type ListingFilters = {
   department?: string;

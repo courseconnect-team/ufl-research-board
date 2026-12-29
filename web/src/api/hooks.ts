@@ -17,6 +17,7 @@ import type {
   FacultyRequest,
   FacultyRequestInput,
   FacultyRequestStatus,
+  ImageChange,
   Listing,
   ListingFilters,
   ListingInput,
@@ -113,15 +114,58 @@ export const useListing = (id: string | undefined) =>
     enabled: !!id,
   });
 
+/** The image couldn't be saved. Any text sent with it already was. */
+export class ImageSaveError extends Error {
+  constructor(public readonly reason: unknown) {
+    super("The image couldn't be saved.");
+    this.name = 'ImageSaveError';
+  }
+}
+
+export type ListingSave = {
+  /** Missing when posting a new listing. */
+  id?: string;
+  /** Leave out when no text changed, so someone else's text edit can't block an image change. */
+  text?: ListingInput & { version?: number };
+  image: ImageChange;
+  /** Called before the image step, so a retry after a failed image updates this same listing. */
+  onTextSaved: (saved: Listing) => void;
+};
+
+/** Saves the text, then the image. If the text is refused, the image isn't sent. */
 export const useSaveListing = () => {
   const qc = useQueryClient();
+  const refresh = () => qc.invalidateQueries({ queryKey: keys.listings });
   return useMutation({
-    mutationFn: ({ id, input }: { id?: string; input: ListingInput }) =>
-      apiFetch<Listing>(id ? `/listings/${id}` : '/listings', {
-        method: id ? 'PUT' : 'POST',
-        body: json(input),
-      }),
-    onSuccess: () => qc.invalidateQueries({ queryKey: keys.listings }),
+    mutationFn: async ({ id, text, image, onTextSaved }: ListingSave) => {
+      let listingId = id;
+      if (text) {
+        const saved = await apiFetch<Listing>(id ? `/listings/${id}` : '/listings', {
+          method: id ? 'PUT' : 'POST',
+          body: json(text),
+        });
+        listingId = saved.id;
+        onTextSaved(saved);
+      }
+      try {
+        if (image.kind === 'new') {
+          await apiFetch<Listing>(`/listings/${listingId}/image`, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'image/jpeg' },
+            body: image.blob,
+          });
+        } else if (image.kind === 'remove') {
+          await apiFetch<void>(`/listings/${listingId}/image`, { method: 'DELETE' });
+        }
+      } catch (err) {
+        throw new ImageSaveError(err);
+      }
+    },
+    onSuccess: refresh,
+    // The text may have been saved, or be out of date. Don't hold up the error message for it.
+    onError: () => {
+      void refresh();
+    },
   });
 };
 
