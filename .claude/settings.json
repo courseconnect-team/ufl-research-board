@@ -68,7 +68,12 @@
       "Edit(/web/e2e/faculty.spec.ts)",
       "Edit(/web/e2e/student.spec.ts)",
       "Edit(/api/src/main/resources/db/migration/V1__init.sql)",
-      "Edit(/api/src/main/resources/db/migration/V2__fuzzy_search.sql)"
+      "Edit(/api/src/main/resources/db/migration/V2__fuzzy_search.sql)",
+      "Edit(/api/src/test/java/com/courseconnect/researchboard/listing/**)",
+      "Edit(/api/src/test/java/com/courseconnect/researchboard/IntegrationTest.java)",
+      "Edit(/api/src/test/resources/listing-baseline.json)",
+      "Edit(/web/e2e/listing-image.spec.ts)",
+      "Edit(/web/e2e/helpers.ts)"
     ]
   }
 }

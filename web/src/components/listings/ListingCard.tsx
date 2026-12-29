@@ -23,6 +23,7 @@ import { brand } from '@/theme/theme';
 import { formatDate, isPastDeadline } from '@/lib/format';
 import StatusChip from '../StatusChip';
 import { departmentGradient } from './departmentGradient';
+import ListingImage from './ListingImage';
 
 /** Fits as many 300px+ columns as the width allows. */
 export const cardGridSx = {
@@ -120,6 +121,7 @@ export default function ListingCard({
           }}
         >
           <ScienceOutlinedIcon sx={{ fontSize: 48, color: 'rgba(255,255,255,0.45)' }} />
+          <ListingImage imageId={listing.imageId} />
           <Chip
             label={listing.department.code}
             size="small"

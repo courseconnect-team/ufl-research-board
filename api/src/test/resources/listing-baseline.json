@@ -1,0 +1,1262 @@
+[
+  {
+    "case": "create 1",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of turbine and genome 957","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":" Dr. O'Neil ","applicationDeadline":"2032-10-19","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Graduate"],"phdStudentContact":"  ","prerequisites":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Study of turbine and genome 957","description":"Help with battery experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2032-10-19","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Graduate"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 2",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for turbine and vision 374","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2031-05-27","hoursPerWeek":" up to 20 ","terms":["Summer 2030","Spring 2030"],"studentLevels":["Sophomore"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Lab for turbine and vision 374","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Other","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2031-05-27","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030"],"studentLevels":["Sophomore"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 3",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for neural and battery 493","description":"Help with polymer experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2021-01-18","hoursPerWeek":"10-15","terms":["Spring 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Lab for neural and battery 493","description":"Help with polymer experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2021-01-18","hoursPerWeek":"10-15","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Sophomore"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 4",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for robotics and genome 490","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2024-02-07","hoursPerWeek":"10","terms":["Summer 2030"],"studentLevels":["Junior"],"applicationRequirements":"  ","website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Lab for robotics and genome 490","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Lab Assistant","compensation":"$15/hr","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2024-02-07","hoursPerWeek":"10","prerequisites":null,"terms":["Summer 2030"],"studentLevels":["Junior"],"applicationRequirements":null,"website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 5",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for polymer and neural 732","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Other","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2028-05-06","hoursPerWeek":"10-15","terms":["Fall 2030"],"studentLevels":["Senior","Freshman","Junior"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Lab for polymer and neural 732","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Other","compensation":"Volunteer","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2028-05-06","hoursPerWeek":"10-15","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Fall 2030"],"studentLevels":["Freshman","Junior","Senior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 6",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to genome and genome 74","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":" Dr. O'Neil ","applicationDeadline":"2031-03-30","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Freshman","Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":null,"website":"","facultyMemberEmails":[]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Intro to genome and genome 74","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Field Work","compensation":"$15/hr","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2031-03-30","hoursPerWeek":"up to 20","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Freshman","Sophomore","Junior"],"applicationRequirements":null,"website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 7",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to genome and robotics 196","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2025-12-28","hoursPerWeek":"10","terms":["Spring 2031"],"studentLevels":["Junior","Sophomore"],"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Intro to genome and robotics 196","description":"Help with genome experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2025-12-28","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2031"],"studentLevels":["Sophomore","Junior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 8",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for genome and neural 750","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2026-06-13","hoursPerWeek":" up to 20 ","terms":["Summer 2030"],"studentLevels":["Senior","Freshman"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Lab for genome and neural 750","description":"Help with genome experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2026-06-13","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Summer 2030"],"studentLevels":["Freshman","Senior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 9",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and battery 773","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2027-08-04","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Senior"],"website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Study of battery and battery 773","description":"Help with battery experiments.\nNo experience needed.","department":{"id":"ece","code":"ECE","fullName":"Electrical and Computer Engineering"},"natureOfJob":"Lab Assistant","compensation":"$15/hr","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2027-08-04","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Senior"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 10",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for turbine and neural 443","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2028-12-23","hoursPerWeek":"10","terms":["Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Junior","Sophomore"],"applicationRequirements":"  ","website":"","facultyMemberEmails":[]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Lab for turbine and neural 443","description":"Help with battery experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2028-12-23","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030","Summer 2030","Spring 2031"],"studentLevels":["Sophomore","Junior"],"applicationRequirements":null,"website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 11",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for climate and neural 670","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Other","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2029-03-22","hoursPerWeek":"10-15","terms":["Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Graduate","Senior","Freshman"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Lab for climate and neural 670","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Other","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":"Some <b>text</b> & \"quotes\"","applicationDeadline":"2029-03-22","hoursPerWeek":"10-15","prerequisites":null,"terms":["Spring 2030","Summer 2030","Spring 2031"],"studentLevels":["Freshman","Senior","Graduate"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 12",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of neural and neural 222","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Other","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2027-07-14","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Senior","Freshman"],"phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Study of neural and neural 222","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"ece","code":"ECE","fullName":"Electrical and Computer Engineering"},"natureOfJob":"Other","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2027-07-14","hoursPerWeek":"up to 20","prerequisites":null,"terms":["Spring 2030","Summer 2030","Fall 2030","Spring 2031"],"studentLevels":["Freshman","Senior"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 13",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for neural and neural 787","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2022-09-09","hoursPerWeek":"10","terms":["Fall 2030","Spring 2031"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":"  ","website":"","facultyMemberEmails":[]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Lab for neural and neural 787","description":"Help with genome experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2022-09-09","hoursPerWeek":"10","prerequisites":null,"terms":["Fall 2030","Spring 2031"],"studentLevels":["Sophomore","Junior"],"applicationRequirements":null,"website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 14",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of climate and vision 470","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Other","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2025-03-27","hoursPerWeek":"10-15","terms":["Fall 2030","Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Junior"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Study of climate and vision 470","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Other","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2025-03-27","hoursPerWeek":"10-15","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030","Fall 2030","Spring 2031"],"studentLevels":["Junior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 15",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to turbine and robotics 790","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2027-08-18","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Freshman","Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":"  ","website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Intro to turbine and robotics 790","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"ece","code":"ECE","fullName":"Electrical and Computer Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2027-08-18","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Freshman","Sophomore","Junior"],"applicationRequirements":null,"website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create 16",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to genome and climate 211","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2021-03-10","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Sophomore"],"applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"Intro to genome and climate 211","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Lab Assistant","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2021-03-10","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Sophomore"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create with the longest allowed text",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"T… (200 characters)","description":"d… (10000 characters)","departmentId":"bme","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2020-11-29","hoursPerWeek":"9… (50 characters)","terms":["Fall 2030","Spring 2031","Summer 2030"],"studentLevels":["Graduate","Senior","Freshman","Junior"],"phdStudentContact":"  ","prerequisites":null,"applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 201,
+    "answer": {"id":"<id>","title":"T… (200 characters)","description":"d… (10000 characters)","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2020-11-29","hoursPerWeek":"9… (50 characters)","prerequisites":null,"terms":["Summer 2030","Fall 2030","Spring 2031"],"studentLevels":["Freshman","Junior","Senior","Graduate"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create with title = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":null,"description":"Help with polymer experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Other","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2024-10-07","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"title":"Title is required."}}
+  },
+  {
+    "case": "create with title = \"\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2029-12-27","hoursPerWeek":"10-15","terms":["Spring 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"title":"Title is required."}}
+  },
+  {
+    "case": "create with title = \"  \"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  ","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2023-01-21","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031","Summer 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"prerequisites":null,"applicationRequirements":null,"website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"title":"Title is required."}}
+  },
+  {
+    "case": "create with description = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to polymer and neural 296","description":null,"departmentId":"mse","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2028-03-10","hoursPerWeek":"10","terms":["Summer 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"description":"Description is required."}}
+  },
+  {
+    "case": "create with description = \"\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of turbine and polymer 229","description":"","departmentId":"ece","natureOfJob":"Other","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2029-11-29","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"description":"Description is required."}}
+  },
+  {
+    "case": "create with description = \"  \"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of turbine and polymer 955","description":"  ","departmentId":"cise","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2028-04-12","hoursPerWeek":"10-15","terms":["Fall 2030","Spring 2031"],"studentLevels":["Graduate","Senior","Freshman"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"description":"Description is required."}}
+  },
+  {
+    "case": "create with departmentId = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and turbine 577","description":"Help with genome experiments.\nNo experience needed. ","departmentId":null,"natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2033-08-03","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Senior"],"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"departmentId":"Select a department."}}
+  },
+  {
+    "case": "create with departmentId = \"\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to climate and turbine 627","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2026-09-09","hoursPerWeek":"10-15","terms":["Spring 2030"],"studentLevels":["Graduate","Senior","Freshman","Junior","Sophomore"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"departmentId":"Select a department."}}
+  },
+  {
+    "case": "create with departmentId = \"  \"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of turbine and neural 712","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"  ","natureOfJob":"Field Work","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2026-05-20","hoursPerWeek":"10-15","terms":["Summer 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"applicationRequirements":null,"website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"departmentId":"Select a department."}}
+  },
+  {
+    "case": "create with natureOfJob = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to climate and vision 373","description":"Help with polymer experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":null,"compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2022-09-28","hoursPerWeek":"10-15","terms":["Fall 2030","Spring 2031"],"studentLevels":["Sophomore"],"prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"natureOfJob":"Select the nature of the job."}}
+  },
+  {
+    "case": "create with natureOfJob = \"\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to turbine and turbine 902","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"","compensation":" $15/hr ","facultyContact":" Dr. O'Neil ","applicationDeadline":"2030-07-29","hoursPerWeek":"10-15","terms":["Spring 2031"],"studentLevels":["Graduate","Senior","Freshman","Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":"  ","applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"natureOfJob":"Select the nature of the job."}}
+  },
+  {
+    "case": "create with natureOfJob = \"  \"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to robotics and robotics 878","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"  ","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2023-07-27","hoursPerWeek":"10-15","terms":["Spring 2031"],"studentLevels":["Freshman","Junior","Sophomore"],"prerequisites":null,"applicationRequirements":"  ","website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"natureOfJob":"Select the nature of the job."}}
+  },
+  {
+    "case": "create with compensation = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for robotics and robotics 300","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Other","compensation":null,"facultyContact":"prof@test.edu","applicationDeadline":"2031-03-13","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Senior"],"phdStudentContact":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"compensation":"Compensation is required."}}
+  },
+  {
+    "case": "create with compensation = \"\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for neural and genome 478","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Lab Assistant","compensation":"","facultyContact":"prof@test.edu","applicationDeadline":"2025-02-25","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Freshman","Junior","Sophomore"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"compensation":"Compensation is required."}}
+  },
+  {
+    "case": "create with compensation = \"  \"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for vision and neural 395","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Field Work","compensation":"  ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2027-10-30","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031"],"studentLevels":["Graduate"],"phdStudentContact":"  ","applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"compensation":"Compensation is required."}}
+  },
+  {
+    "case": "create with facultyContact = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of genome and climate 113","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":null,"applicationDeadline":"2029-08-31","hoursPerWeek":" up to 20 ","terms":["Summer 2030","Spring 2030"],"studentLevels":["Freshman"],"phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":"  ","website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyContact":"Faculty contact is required."}}
+  },
+  {
+    "case": "create with facultyContact = \"\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for battery and polymer 726","description":"Help with polymer experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"","applicationDeadline":"2026-05-29","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyContact":"Faculty contact is required."}}
+  },
+  {
+    "case": "create with facultyContact = \"  \"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to neural and turbine 267","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"  ","applicationDeadline":"2031-09-21","hoursPerWeek":"10-15","terms":["Fall 2030","Spring 2031","Summer 2030"],"studentLevels":["Freshman","Junior"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyContact":"Faculty contact is required."}}
+  },
+  {
+    "case": "create with hoursPerWeek = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and turbine 891","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2032-01-02","hoursPerWeek":null,"terms":["Fall 2030","Spring 2031","Summer 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"Hours per week are required."}}
+  },
+  {
+    "case": "create with hoursPerWeek = \"\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to robotics and neural 745","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2022-07-19","hoursPerWeek":"","terms":["Spring 2031"],"studentLevels":["Graduate"],"applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"Hours per week are required."}}
+  },
+  {
+    "case": "create with hoursPerWeek = \"  \"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of genome and polymer 864","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2025-03-07","hoursPerWeek":"  ","terms":["Spring 2031"],"studentLevels":["Graduate","Senior","Freshman","Junior"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"Hours per week are required."}}
+  },
+  {
+    "case": "create with applicationDeadline = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for robotics and genome 260","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"Dr. Zoë Núñez","applicationDeadline":null,"hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Junior"],"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"applicationDeadline":"Application deadline is required."}}
+  },
+  {
+    "case": "create with applicationDeadline = \"soon\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and turbine 903","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"soon","hoursPerWeek":"10","terms":["Fall 2030","Spring 2031"],"studentLevels":["Freshman"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Failed to read request","status":400,"title":"Bad Request"}
+  },
+  {
+    "case": "create with applicationDeadline = \"2031-02-30\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of genome and climate 246","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Other","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2031-02-30","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031","Summer 2030"],"studentLevels":["Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":"  ","website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Failed to read request","status":400,"title":"Bad Request"}
+  },
+  {
+    "case": "create with terms = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for climate and robotics 523","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2028-11-27","hoursPerWeek":" up to 20 ","terms":null,"studentLevels":["Freshman","Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"terms":"Pick at least one term."}}
+  },
+  {
+    "case": "create with terms = []",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to genome and climate 813","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2027-07-25","hoursPerWeek":"10-15","terms":[],"studentLevels":["Graduate","Senior","Freshman","Junior","Sophomore"],"prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"terms":"Pick at least one term."}}
+  },
+  {
+    "case": "create with terms = [\" \"]",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to robotics and polymer 594","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2023-02-01","hoursPerWeek":" up to 20 ","terms":[" "],"studentLevels":["Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"terms[]":"must not be blank"}}
+  },
+  {
+    "case": "create with terms = [\"t… (31 characters)\"]",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for climate and polymer 597","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2021-08-19","hoursPerWeek":"10-15","terms":["t… (31 characters)"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"prerequisites":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"terms[]":"size must be between 0 and 30"}}
+  },
+  {
+    "case": "create with studentLevels = null",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to vision and polymer 754","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Other","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2020-05-08","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":null,"phdStudentContact":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"studentLevels":"Pick at least one student level."}}
+  },
+  {
+    "case": "create with studentLevels = []",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and battery 832","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Other","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2026-12-13","hoursPerWeek":"10-15","terms":["Fall 2030","Spring 2031"],"studentLevels":[],"prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"studentLevels":"Pick at least one student level."}}
+  },
+  {
+    "case": "create with studentLevels = [\" \"]",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for turbine and turbine 143","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2024-11-25","hoursPerWeek":"10","terms":["Summer 2030"],"studentLevels":[" "],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"studentLevels[]":"must not be blank"}}
+  },
+  {
+    "case": "create with studentLevels = [\"Alumni\"]",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of genome and battery 279","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2022-10-16","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Alumni"],"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Unknown student level: Alumni","status":400,"title":"Bad Request","type":"/errors/invalid-student-level","code":"invalid-student-level"}
+  },
+  {
+    "case": "create with studentLevels = \"Senior\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and turbine 57","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":" Dr. O'Neil ","applicationDeadline":"2024-10-04","hoursPerWeek":"10-15","terms":["Summer 2030"],"studentLevels":"Senior","phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Failed to read request","status":400,"title":"Bad Request"}
+  },
+  {
+    "case": "create with website = \"example.com\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to climate and turbine 375","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2021-07-16","hoursPerWeek":"10","terms":["Spring 2031"],"studentLevels":["Freshman"],"phdStudentContact":"  ","prerequisites":null,"applicationRequirements":"  ","website":"example.com","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"website":"Enter a full http(s) URL."}}
+  },
+  {
+    "case": "create with website = \"ftp://example.com\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for vision and robotics 360","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2024-04-24","hoursPerWeek":"10-15","terms":["Fall 2030","Spring 2031"],"studentLevels":["Junior"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"ftp://example.com","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"website":"Enter a full http(s) URL."}}
+  },
+  {
+    "case": "create with website = \"javascript:alert(1)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for robotics and vision 983","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2027-08-17","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":null,"applicationRequirements":"  ","website":"javascript:alert(1)","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"website":"Enter a full http(s) URL."}}
+  },
+  {
+    "case": "create with facultyMemberEmails = [\" \"]",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for neural and battery 73","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2029-08-23","hoursPerWeek":" up to 20 ","terms":["Summer 2030","Spring 2030"],"studentLevels":["Graduate","Senior"],"applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":[" "]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyMemberEmails[0]":"must not be blank"}}
+  },
+  {
+    "case": "create with facultyMemberEmails = [\"nobody@test.edu\",\"baseline-student@test.edu\",\"baseline-cofaculty@test.edu\"]",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to climate and neural 62","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":" Dr. O'Neil ","applicationDeadline":"2030-03-25","hoursPerWeek":"10-15","terms":["Summer 2030","Spring 2030"],"studentLevels":["Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":["nobody@test.edu","baseline-student@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"No approved faculty account for: baseline-student@test.edu, nobody@test.edu","status":400,"title":"Bad Request","type":"/errors/unknown-faculty","code":"unknown-faculty"}
+  },
+  {
+    "case": "create with departmentId = \"astrology\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of polymer and vision 423","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"astrology","natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2021-01-28","hoursPerWeek":"10-15","terms":["Summer 2030","Spring 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"phdStudentContact":null,"applicationRequirements":null,"website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Unknown department: astrology","status":400,"title":"Bad Request","type":"/errors/unknown-department","code":"unknown-department"}
+  },
+  {
+    "case": "create with natureOfJob = \"Astronaut\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and robotics 159","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Astronaut","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2031-07-23","hoursPerWeek":"10-15","terms":["Spring 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Unknown nature of job: Astronaut","status":400,"title":"Bad Request","type":"/errors/invalid-nature-of-job","code":"invalid-nature-of-job"}
+  },
+  {
+    "case": "create with title = \"x… (201 characters)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"x… (201 characters)","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2030-05-02","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"phdStudentContact":null,"applicationRequirements":null,"website":"","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"title":"size must be between 0 and 200"}}
+  },
+  {
+    "case": "create with description = \"x… (10001 characters)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for climate and battery 22","description":"x… (10001 characters)","departmentId":"bme","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2020-05-03","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Sophomore"],"phdStudentContact":"  ","prerequisites":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"description":"size must be between 0 and 10000"}}
+  },
+  {
+    "case": "create with compensation = \"x… (201 characters)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of neural and polymer 744","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"x… (201 characters)","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2033-01-23","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Senior","Freshman"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"compensation":"size must be between 0 and 200"}}
+  },
+  {
+    "case": "create with facultyContact = \"x… (201 characters)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for climate and battery 442","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":"x… (201 characters)","applicationDeadline":"2020-01-15","hoursPerWeek":"10","terms":["Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyContact":"size must be between 0 and 200"}}
+  },
+  {
+    "case": "create with phdStudentContact = \"x… (201 characters)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and climate 136","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Other","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2023-12-24","hoursPerWeek":"10","terms":["Summer 2030"],"studentLevels":["Senior"],"applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":[],"phdStudentContact":"x… (201 characters)"},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"phdStudentContact":"size must be between 0 and 200"}}
+  },
+  {
+    "case": "create with hoursPerWeek = \"x… (51 characters)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to polymer and genome 962","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2029-03-24","hoursPerWeek":"x… (51 characters)","terms":["Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"size must be between 0 and 50"}}
+  },
+  {
+    "case": "create with prerequisites = \"x… (2001 characters)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Intro to battery and battery 245","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Other","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2027-04-05","hoursPerWeek":"10-15","terms":["Summer 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":"x… (2001 characters)","applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"prerequisites":"size must be between 0 and 2000"}}
+  },
+  {
+    "case": "create with applicationRequirements = \"x… (2001 characters)\"",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for turbine and robotics 562","description":"Help with polymer experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":" $15/hr ","facultyContact":" Dr. O'Neil ","applicationDeadline":"2033-07-24","hoursPerWeek":"10-15","terms":["Summer 2030","Spring 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"x… (2001 characters)","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"applicationRequirements":"size must be between 0 and 2000"}}
+  },
+  {
+    "case": "create with nothing filled in",
+    "request": "POST /api/v1/listings",
+    "input": {},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"applicationDeadline":"Application deadline is required.","facultyContact":"Faculty contact is required.","departmentId":"Select a department.","studentLevels":"Pick at least one student level.","natureOfJob":"Select the nature of the job.","description":"Description is required.","terms":"Pick at least one term.","compensation":"Compensation is required.","title":"Title is required.","hoursPerWeek":"Hours per week are required."}}
+  },
+  {
+    "case": "create with broken JSON",
+    "request": "POST /api/v1/listings",
+    "input": "{ \"title\": ",
+    "status": 400,
+    "answer": {"detail":"Failed to read request","status":400,"title":"Bad Request"}
+  },
+  {
+    "case": "edit 1",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for turbine and genome 223","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2030-10-09","hoursPerWeek":"10","terms":["Spring 2031"],"studentLevels":["Graduate"],"prerequisites":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for turbine and genome 223","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Field Work","compensation":"$15/hr","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2030-10-09","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2031"],"studentLevels":["Graduate"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 1, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for turbine and genome 223","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Field Work","compensation":"$15/hr","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2030-10-09","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2031"],"studentLevels":["Graduate"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 2",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of polymer and robotics 162","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Field Work","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2030-11-03","hoursPerWeek":"10-15","terms":["Summer 2030"],"studentLevels":["Freshman","Junior","Sophomore"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Study of polymer and robotics 162","description":"Help with neural experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Field Work","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2030-11-03","hoursPerWeek":"10-15","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Summer 2030"],"studentLevels":["Freshman","Sophomore","Junior"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 2, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Study of polymer and robotics 162","description":"Help with neural experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Field Work","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2030-11-03","hoursPerWeek":"10-15","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Summer 2030"],"studentLevels":["Freshman","Sophomore","Junior"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 3",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for climate and vision 439","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2023-09-22","hoursPerWeek":"10-15","terms":["Fall 2030"],"studentLevels":["Freshman"],"phdStudentContact":"  ","prerequisites":null,"applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for climate and vision 439","description":"Help with climate experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2023-09-22","hoursPerWeek":"10-15","prerequisites":null,"terms":["Fall 2030"],"studentLevels":["Freshman"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 3, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for climate and vision 439","description":"Help with climate experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2023-09-22","hoursPerWeek":"10-15","prerequisites":null,"terms":["Fall 2030"],"studentLevels":["Freshman"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 4",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to vision and robotics 405","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2024-12-04","hoursPerWeek":"10","terms":["Fall 2030","Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Graduate","Senior"],"phdStudentContact":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Intro to vision and robotics 405","description":"Help with climate experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2024-12-04","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030","Summer 2030","Fall 2030","Spring 2031"],"studentLevels":["Senior","Graduate"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 4, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Intro to vision and robotics 405","description":"Help with climate experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2024-12-04","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030","Summer 2030","Fall 2030","Spring 2031"],"studentLevels":["Senior","Graduate"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 5",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of climate and climate 489","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2026-01-20","hoursPerWeek":" up to 20 ","terms":["Summer 2030","Spring 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Study of climate and climate 489","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2026-01-20","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030"],"studentLevels":["Freshman","Sophomore","Junior","Senior"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 5, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Study of climate and climate 489","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2026-01-20","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030"],"studentLevels":["Freshman","Sophomore","Junior","Senior"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 6",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of polymer and neural 812","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2025-06-03","hoursPerWeek":"10","terms":["Summer 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Study of polymer and neural 812","description":"Help with neural experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2025-06-03","hoursPerWeek":"10","prerequisites":null,"terms":["Summer 2030"],"studentLevels":["Sophomore"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 6, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Study of polymer and neural 812","description":"Help with neural experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2025-06-03","hoursPerWeek":"10","prerequisites":null,"terms":["Summer 2030"],"studentLevels":["Sophomore"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 7",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for battery and genome 21","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2030-02-25","hoursPerWeek":" up to 20 ","terms":["Fall 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for battery and genome 21","description":"Help with neural experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2030-02-25","hoursPerWeek":"up to 20","prerequisites":null,"terms":["Fall 2030"],"studentLevels":["Sophomore"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 7, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for battery and genome 21","description":"Help with neural experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2030-02-25","hoursPerWeek":"up to 20","prerequisites":null,"terms":["Fall 2030"],"studentLevels":["Sophomore"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 8",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for vision and polymer 55","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2030-12-05","hoursPerWeek":"10","terms":["Summer 2030","Spring 2030"],"studentLevels":["Graduate","Senior","Freshman"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for vision and polymer 55","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2030-12-05","hoursPerWeek":"10","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030"],"studentLevels":["Freshman","Senior","Graduate"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 8, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for vision and polymer 55","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2030-12-05","hoursPerWeek":"10","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030"],"studentLevels":["Freshman","Senior","Graduate"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 9",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to climate and vision 250","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2021-04-04","hoursPerWeek":"10-15","terms":["Summer 2030"],"studentLevels":["Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Intro to climate and vision 250","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":"Some <b>text</b> & \"quotes\"","applicationDeadline":"2021-04-04","hoursPerWeek":"10-15","prerequisites":null,"terms":["Summer 2030"],"studentLevels":["Junior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 9, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Intro to climate and vision 250","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":"Some <b>text</b> & \"quotes\"","applicationDeadline":"2021-04-04","hoursPerWeek":"10-15","prerequisites":null,"terms":["Summer 2030"],"studentLevels":["Junior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 10",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for vision and turbine 335","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2029-08-17","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031"],"studentLevels":["Senior"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for vision and turbine 335","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Other","compensation":"Volunteer","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2029-08-17","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Fall 2030","Spring 2031"],"studentLevels":["Senior"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit 10, read back",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for vision and turbine 335","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Other","compensation":"Volunteer","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2029-08-17","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Fall 2030","Spring 2031"],"studentLevels":["Senior"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "edit with title = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":null,"description":"Help with climate experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2022-09-29","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Graduate","Senior","Freshman","Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"title":"Title is required."}}
+  },
+  {
+    "case": "edit with title = \"\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2027-07-27","hoursPerWeek":"10-15","terms":["Spring 2030"],"studentLevels":["Freshman","Junior"],"prerequisites":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"title":"Title is required."}}
+  },
+  {
+    "case": "edit with title = \"  \"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  ","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2030-03-19","hoursPerWeek":"10","terms":["Summer 2030","Spring 2030"],"studentLevels":["Senior","Freshman","Junior"],"phdStudentContact":"  ","prerequisites":null,"applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"title":"Title is required."}}
+  },
+  {
+    "case": "edit with description = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of robotics and robotics 753","description":null,"departmentId":"cise","natureOfJob":"Other","compensation":"Volunteer","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2030-01-21","hoursPerWeek":" up to 20 ","terms":["Summer 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":null,"website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"description":"Description is required."}}
+  },
+  {
+    "case": "edit with description = \"\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for robotics and climate 22","description":"","departmentId":"ece","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2030-09-19","hoursPerWeek":" up to 20 ","terms":["Summer 2030","Spring 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":null,"website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"description":"Description is required."}}
+  },
+  {
+    "case": "edit with description = \"  \"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for robotics and climate 887","description":"  ","departmentId":"bme","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2023-05-19","hoursPerWeek":"10-15","terms":["Spring 2031","Summer 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":null,"applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"description":"Description is required."}}
+  },
+  {
+    "case": "edit with departmentId = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for turbine and genome 64","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":null,"natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2033-06-14","hoursPerWeek":"10-15","terms":["Spring 2030"],"studentLevels":["Graduate","Senior","Freshman","Junior","Sophomore"],"prerequisites":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"departmentId":"Select a department."}}
+  },
+  {
+    "case": "edit with departmentId = \"\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for robotics and genome 308","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"","natureOfJob":"Other","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2020-10-15","hoursPerWeek":"10","terms":["Summer 2030","Spring 2030"],"studentLevels":["Graduate","Senior","Freshman"],"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"departmentId":"Select a department."}}
+  },
+  {
+    "case": "edit with departmentId = \"  \"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for neural and robotics 352","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"  ","natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2020-12-28","hoursPerWeek":"10-15","terms":["Fall 2030","Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Graduate","Senior","Freshman","Junior"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"departmentId":"Select a department."}}
+  },
+  {
+    "case": "edit with natureOfJob = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to vision and neural 969","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":null,"compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2020-11-03","hoursPerWeek":"10","terms":["Summer 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":null,"applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"natureOfJob":"Select the nature of the job."}}
+  },
+  {
+    "case": "edit with natureOfJob = \"\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for neural and turbine 910","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2032-01-17","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"natureOfJob":"Select the nature of the job."}}
+  },
+  {
+    "case": "edit with natureOfJob = \"  \"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for turbine and genome 672","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"  ","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2022-08-28","hoursPerWeek":"10","terms":["Spring 2031"],"studentLevels":["Freshman","Junior"],"phdStudentContact":"  ","applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"natureOfJob":"Select the nature of the job."}}
+  },
+  {
+    "case": "edit with compensation = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to vision and neural 206","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Research Assistant","compensation":null,"facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2022-04-17","hoursPerWeek":" up to 20 ","terms":["Spring 2031"],"studentLevels":["Sophomore"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"compensation":"Compensation is required."}}
+  },
+  {
+    "case": "edit with compensation = \"\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to climate and neural 806","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Research Assistant","compensation":"","facultyContact":"prof@test.edu","applicationDeadline":"2021-11-12","hoursPerWeek":"10-15","terms":["Summer 2030"],"studentLevels":["Junior"],"phdStudentContact":"  ","prerequisites":null,"website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"compensation":"Compensation is required."}}
+  },
+  {
+    "case": "edit with compensation = \"  \"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to robotics and vision 623","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Research Assistant","compensation":"  ","facultyContact":"prof@test.edu","applicationDeadline":"2025-07-06","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":null,"website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"compensation":"Compensation is required."}}
+  },
+  {
+    "case": "edit with facultyContact = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to battery and robotics 827","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Field Work","compensation":"3 credits","facultyContact":null,"applicationDeadline":"2030-03-03","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyContact":"Faculty contact is required."}}
+  },
+  {
+    "case": "edit with facultyContact = \"\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of robotics and robotics 609","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Other","compensation":"3 credits","facultyContact":"","applicationDeadline":"2023-04-21","hoursPerWeek":"10","terms":["Spring 2031"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyContact":"Faculty contact is required."}}
+  },
+  {
+    "case": "edit with facultyContact = \"  \"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for robotics and turbine 823","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Other","compensation":"3 credits","facultyContact":"  ","applicationDeadline":"2032-03-28","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Senior","Freshman","Junior","Sophomore"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyContact":"Faculty contact is required."}}
+  },
+  {
+    "case": "edit with hoursPerWeek = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of genome and polymer 228","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Other","compensation":"Volunteer","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2032-09-20","hoursPerWeek":null,"terms":["Summer 2030","Spring 2030"],"studentLevels":["Freshman","Junior"],"phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"Hours per week are required."}}
+  },
+  {
+    "case": "edit with hoursPerWeek = \"\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to neural and genome 388","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Other","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2029-07-31","hoursPerWeek":"","terms":["Fall 2030"],"studentLevels":["Senior","Freshman","Junior"],"phdStudentContact":"  ","prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"Hours per week are required."}}
+  },
+  {
+    "case": "edit with hoursPerWeek = \"  \"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of battery and climate 693","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Other","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2028-07-01","hoursPerWeek":"  ","terms":["Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Graduate","Senior","Freshman","Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":"  ","applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"Hours per week are required."}}
+  },
+  {
+    "case": "edit with applicationDeadline = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for genome and climate 160","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":null,"hoursPerWeek":"10-15","terms":["Fall 2030","Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":"  ","applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"applicationDeadline":"Application deadline is required."}}
+  },
+  {
+    "case": "edit with applicationDeadline = \"soon\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to neural and turbine 554","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"soon","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Freshman"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":null,"website":"","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Failed to read request","status":400,"title":"Bad Request"}
+  },
+  {
+    "case": "edit with applicationDeadline = \"2031-02-30\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of climate and genome 337","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Field Work","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2031-02-30","hoursPerWeek":"10","terms":["Summer 2030"],"studentLevels":["Freshman","Junior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Failed to read request","status":400,"title":"Bad Request"}
+  },
+  {
+    "case": "edit with terms = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of battery and climate 763","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2026-12-14","hoursPerWeek":"10-15","terms":null,"studentLevels":["Freshman","Junior"],"prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"terms":"Pick at least one term."}}
+  },
+  {
+    "case": "edit with terms = []",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for polymer and genome 376","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2028-08-18","hoursPerWeek":"10","terms":[],"studentLevels":["Senior"],"phdStudentContact":null,"prerequisites":"  ","website":"","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"terms":"Pick at least one term."}}
+  },
+  {
+    "case": "edit with terms = [\" \"]",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of climate and neural 65","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2020-11-26","hoursPerWeek":" up to 20 ","terms":[" "],"studentLevels":["Sophomore"],"prerequisites":"  ","applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"terms[]":"must not be blank"}}
+  },
+  {
+    "case": "edit with terms = [\"t… (31 characters)\"]",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to battery and vision 416","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2021-06-04","hoursPerWeek":"10-15","terms":["t… (31 characters)"],"studentLevels":["Sophomore"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":"  ","applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"terms[]":"size must be between 0 and 30"}}
+  },
+  {
+    "case": "edit with studentLevels = null",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of neural and vision 968","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2029-10-21","hoursPerWeek":"10","terms":["Summer 2030"],"studentLevels":null,"phdStudentContact":"  ","prerequisites":null,"applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"studentLevels":"Pick at least one student level."}}
+  },
+  {
+    "case": "edit with studentLevels = []",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of turbine and climate 54","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2020-08-14","hoursPerWeek":" up to 20 ","terms":["Summer 2030"],"studentLevels":[],"prerequisites":"  ","applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"studentLevels":"Pick at least one student level."}}
+  },
+  {
+    "case": "edit with studentLevels = [\" \"]",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for robotics and turbine 310","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Field Work","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2021-05-30","hoursPerWeek":" up to 20 ","terms":["Summer 2030","Spring 2030"],"studentLevels":[" "],"phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":"  ","website":"","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"studentLevels[]":"must not be blank"}}
+  },
+  {
+    "case": "edit with studentLevels = [\"Alumni\"]",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to battery and neural 665","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2028-07-18","hoursPerWeek":"10","terms":["Fall 2030","Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Alumni"],"phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Unknown student level: Alumni","status":400,"title":"Bad Request","type":"/errors/invalid-student-level","code":"invalid-student-level"}
+  },
+  {
+    "case": "edit with studentLevels = \"Senior\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of neural and turbine 530","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2024-11-16","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":"Senior","phdStudentContact":null,"prerequisites":"  ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Failed to read request","status":400,"title":"Bad Request"}
+  },
+  {
+    "case": "edit with website = \"example.com\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of genome and polymer 801","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2025-07-23","hoursPerWeek":"10-15","terms":["Summer 2030"],"studentLevels":["Sophomore"],"phdStudentContact":"  ","prerequisites":"  ","website":"example.com","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"website":"Enter a full http(s) URL."}}
+  },
+  {
+    "case": "edit with website = \"ftp://example.com\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to battery and battery 687","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Field Work","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2020-03-05","hoursPerWeek":"10-15","terms":["Spring 2031","Summer 2030"],"studentLevels":["Graduate","Senior","Freshman"],"phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":null,"website":"ftp://example.com","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"website":"Enter a full http(s) URL."}}
+  },
+  {
+    "case": "edit with website = \"javascript:alert(1)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of vision and battery 89","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2024-06-17","hoursPerWeek":" up to 20 ","terms":["Summer 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"javascript:alert(1)","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"website":"Enter a full http(s) URL."}}
+  },
+  {
+    "case": "edit with facultyMemberEmails = [\" \"]",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for battery and neural 289","description":"Help with climate experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2031-05-23","hoursPerWeek":"10","terms":["Fall 2030","Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Senior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":"  ","website":"http://lab.example.org","facultyMemberEmails":[" "]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyMemberEmails[0]":"must not be blank"}}
+  },
+  {
+    "case": "edit with facultyMemberEmails = [\"nobody@test.edu\",\"baseline-student@test.edu\",\"baseline-cofaculty@test.edu\"]",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to climate and robotics 919","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2031-08-16","hoursPerWeek":"10-15","terms":["Summer 2030","Spring 2030"],"studentLevels":["Sophomore"],"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":["nobody@test.edu","baseline-student@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"No approved faculty account for: baseline-student@test.edu, nobody@test.edu","status":400,"title":"Bad Request","type":"/errors/unknown-faculty","code":"unknown-faculty"}
+  },
+  {
+    "case": "edit with departmentId = \"astrology\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for climate and battery 37","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"astrology","natureOfJob":"Research Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2027-08-21","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":null,"applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Unknown department: astrology","status":400,"title":"Bad Request","type":"/errors/unknown-department","code":"unknown-department"}
+  },
+  {
+    "case": "edit with natureOfJob = \"Astronaut\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of vision and climate 488","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Astronaut","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2026-09-20","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Senior","Freshman","Junior"],"phdStudentContact":null,"prerequisites":null,"website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Unknown nature of job: Astronaut","status":400,"title":"Bad Request","type":"/errors/invalid-nature-of-job","code":"invalid-nature-of-job"}
+  },
+  {
+    "case": "edit with title = \"x… (201 characters)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"x… (201 characters)","description":"Help with polymer experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2026-06-10","hoursPerWeek":"10","terms":["Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Sophomore"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"title":"size must be between 0 and 200"}}
+  },
+  {
+    "case": "edit with description = \"x… (10001 characters)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for genome and genome 390","description":"x… (10001 characters)","departmentId":"bme","natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2032-10-26","hoursPerWeek":" up to 20 ","terms":["Spring 2031","Summer 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"description":"size must be between 0 and 10000"}}
+  },
+  {
+    "case": "edit with compensation = \"x… (201 characters)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for climate and climate 924","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Field Work","compensation":"x… (201 characters)","facultyContact":"prof@test.edu","applicationDeadline":"2020-01-05","hoursPerWeek":"10","terms":["Spring 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"compensation":"size must be between 0 and 200"}}
+  },
+  {
+    "case": "edit with facultyContact = \"x… (201 characters)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for battery and genome 723","description":"Help with neural experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":"x… (201 characters)","applicationDeadline":"2031-02-23","hoursPerWeek":" up to 20 ","terms":["Summer 2030"],"studentLevels":["Freshman","Junior","Sophomore"],"prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"facultyContact":"size must be between 0 and 200"}}
+  },
+  {
+    "case": "edit with phdStudentContact = \"x… (201 characters)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"  Lab for genome and neural 365","description":"Help with robotics experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2021-10-25","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Freshman","Junior"],"phdStudentContact":"x… (201 characters)","website":"","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"phdStudentContact":"size must be between 0 and 200"}}
+  },
+  {
+    "case": "edit with hoursPerWeek = \"x… (51 characters)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to turbine and polymer 629","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Field Work","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2025-01-07","hoursPerWeek":"x… (51 characters)","terms":["Fall 2030"],"studentLevels":["Freshman"],"phdStudentContact":"  ","prerequisites":"  ","applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"size must be between 0 and 50"}}
+  },
+  {
+    "case": "edit with prerequisites = \"x… (2001 characters)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Study of turbine and battery 20","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Field Work","compensation":"Volunteer","facultyContact":"prof@test.edu","applicationDeadline":"2033-04-26","hoursPerWeek":"10-15","terms":["Summer 2030"],"studentLevels":["Freshman"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"],"prerequisites":"x… (2001 characters)"},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"prerequisites":"size must be between 0 and 2000"}}
+  },
+  {
+    "case": "edit with applicationRequirements = \"x… (2001 characters)\"",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to vision and turbine 521","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Other","compensation":"3 credits","facultyContact":" Dr. O'Neil ","applicationDeadline":"2024-02-22","hoursPerWeek":"10","terms":["Fall 2030","Spring 2031"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":null,"prerequisites":"  ","applicationRequirements":"x… (2001 characters)","website":"http://lab.example.org","facultyMemberEmails":["baseline-owner@test.edu","baseline-cofaculty@test.edu"]},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"applicationRequirements":"size must be between 0 and 2000"}}
+  },
+  {
+    "case": "edit with nothing filled in",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {},
+    "status": 400,
+    "answer": {"detail":"Please fix the highlighted fields.","status":400,"title":"Bad Request","type":"/errors/validation","code":"validation","errors":{"hoursPerWeek":"Hours per week are required.","title":"Title is required.","natureOfJob":"Select the nature of the job.","applicationDeadline":"Application deadline is required.","facultyContact":"Faculty contact is required.","terms":"Pick at least one term.","compensation":"Compensation is required.","description":"Description is required.","departmentId":"Select a department.","studentLevels":"Pick at least one student level."}}
+  },
+  {
+    "case": "edit with broken JSON",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": "{ \"title\": ",
+    "status": 400,
+    "answer": {"detail":"Failed to read request","status":400,"title":"Bad Request"}
+  },
+  {
+    "case": "after rejected edits, read",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 200,
+    "answer": {"id":"<id>","title":"Lab for vision and turbine 335","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Other","compensation":"Volunteer","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2029-08-17","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Fall 2030","Spring 2031"],"studentLevels":["Senior"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":false,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "create as a student",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"  Lab for climate and genome 344","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Lab Assistant","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2022-10-05","hoursPerWeek":"10-15","terms":["Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Graduate","Senior","Freshman","Junior"],"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 403,
+    "answer": {"detail":"You don't have permission to do that.","status":403,"title":"Forbidden","type":"/errors/forbidden","code":"forbidden"}
+  },
+  {
+    "case": "create signed out",
+    "request": "POST /api/v1/listings",
+    "input": {"title":"Study of battery and robotics 834","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"cise","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2025-10-23","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Graduate","Senior"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 401,
+    "answer": null
+  },
+  {
+    "case": "edit as a student",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to genome and neural 843","description":"Help with battery experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Field Work","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","applicationDeadline":"2024-06-06","hoursPerWeek":" up to 20 ","terms":["Spring 2031","Summer 2030"],"studentLevels":["Junior","Sophomore"],"phdStudentContact":" Some <b>text</b> & \"quotes\" ","prerequisites":"  ","applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"http://lab.example.org","facultyMemberEmails":[]},
+    "status": 403,
+    "answer": {"detail":"You don't have permission to do that.","status":403,"title":"Forbidden","type":"/errors/forbidden","code":"forbidden"}
+  },
+  {
+    "case": "edit as unrelated faculty",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to polymer and turbine 73","description":"Help with vision experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Other","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2022-12-01","hoursPerWeek":" up to 20 ","terms":["Fall 2030","Spring 2031","Summer 2030"],"studentLevels":["Senior"],"phdStudentContact":"  ","prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"https://example.com/lab?a=1","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 403,
+    "answer": {"detail":"Only this listing's faculty can edit it.","status":403,"title":"Forbidden","type":"/errors/forbidden","code":"forbidden"}
+  },
+  {
+    "case": "edit a listing that doesn't exist",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to vision and climate 433","description":"Help with turbine experiments.\nNo experience needed. ","departmentId":"ece","natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","applicationDeadline":"2020-10-19","hoursPerWeek":" up to 20 ","terms":["Fall 2030"],"studentLevels":["Freshman","Junior","Sophomore"],"prerequisites":null,"applicationRequirements":" Some <b>text</b> & \"quotes\" ","website":"","facultyMemberEmails":[]},
+    "status": 404,
+    "answer": {"detail":"Listing not found.","status":404,"title":"Not Found","type":"/errors/not-found","code":"not-found"}
+  },
+  {
+    "case": "search everything",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","size":"100"},
+    "status": 200,
+    "answer": {"items":[{"id":"<id>","title":"Intro to climate and vision 250","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Research Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":"Some <b>text</b> & \"quotes\"","applicationDeadline":"2021-04-04","hoursPerWeek":"10-15","prerequisites":null,"terms":["Summer 2030"],"studentLevels":["Junior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Intro to genome and climate 211","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Lab Assistant","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2021-03-10","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Sophomore"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Intro to turbine and robotics 790","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"ece","code":"ECE","fullName":"Electrical and Computer Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2027-08-18","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Freshman","Sophomore","Junior"],"applicationRequirements":null,"website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Study of climate and vision 470","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Other","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2025-03-27","hoursPerWeek":"10-15","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030","Fall 2030","Spring 2031"],"studentLevels":["Junior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for vision and polymer 55","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2030-12-05","hoursPerWeek":"10","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030"],"studentLevels":["Freshman","Senior","Graduate"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Study of polymer and neural 812","description":"Help with neural experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2025-06-03","hoursPerWeek":"10","prerequisites":null,"terms":["Summer 2030"],"studentLevels":["Sophomore"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for climate and neural 670","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Other","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":"Some <b>text</b> & \"quotes\"","applicationDeadline":"2029-03-22","hoursPerWeek":"10-15","prerequisites":null,"terms":["Spring 2030","Summer 2030","Spring 2031"],"studentLevels":["Freshman","Senior","Graduate"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for turbine and neural 443","description":"Help with battery experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2028-12-23","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2030","Summer 2030","Spring 2031"],"studentLevels":["Sophomore","Junior"],"applicationRequirements":null,"website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for battery and genome 21","description":"Help with neural experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2030-02-25","hoursPerWeek":"up to 20","prerequisites":null,"terms":["Fall 2030"],"studentLevels":["Sophomore"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for genome and neural 750","description":"Help with genome experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2026-06-13","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Summer 2030"],"studentLevels":["Freshman","Senior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Intro to genome and robotics 196","description":"Help with genome experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2025-12-28","hoursPerWeek":"10","prerequisites":null,"terms":["Spring 2031"],"studentLevels":["Sophomore","Junior"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Intro to genome and genome 74","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Field Work","compensation":"$15/hr","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2031-03-30","hoursPerWeek":"up to 20","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Freshman","Sophomore","Junior"],"applicationRequirements":null,"website":null,"owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for climate and vision 439","description":"Help with climate experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Research Assistant","compensation":"$15/hr","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2023-09-22","hoursPerWeek":"10-15","prerequisites":null,"terms":["Fall 2030"],"studentLevels":["Freshman"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Study of climate and climate 489","description":"Help with robotics experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2026-01-20","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030"],"studentLevels":["Freshman","Sophomore","Junior","Senior"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for neural and battery 493","description":"Help with polymer experiments.\nNo experience needed.","department":{"id":"mse","code":"MSE","fullName":"Materials Science and Engineering"},"natureOfJob":"Lab Assistant","compensation":"3 credits","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2021-01-18","hoursPerWeek":"10-15","prerequisites":null,"terms":["Spring 2030"],"studentLevels":["Sophomore"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for turbine and vision 374","description":"Help with turbine experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Other","compensation":"3 credits","facultyContact":"Dr. Zoë Núñez","phdStudentContact":null,"applicationDeadline":"2031-05-27","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030"],"studentLevels":["Sophomore"],"applicationRequirements":"Some <b>text</b> & \"quotes\"","website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"},{"id":"<id>","title":"Lab for vision and turbine 335","description":"Help with vision experiments.\nNo experience needed.","department":{"id":"cise","code":"CISE","fullName":"Computer and Information Sciences and Engineering"},"natureOfJob":"Other","compensation":"Volunteer","facultyContact":"prof@test.edu","phdStudentContact":null,"applicationDeadline":"2029-08-17","hoursPerWeek":"up to 20","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Fall 2030","Spring 2031"],"studentLevels":["Senior"],"applicationRequirements":null,"website":"https://example.com/lab?a=1","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}],"page":0,"size":100,"totalElements":17,"totalPages":1}
+  },
+  {
+    "case": "search 1",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Graduate","mine":"true","q":"clima"},
+    "status": 200,
+    "answer": {"items":["Lab for climate and neural 670"],"page":0,"size":20,"totalElements":1,"totalPages":1}
+  },
+  {
+    "case": "search 2",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Sophomore","mine":"true","q":"batery","term":"Spring 2030"},
+    "status": 200,
+    "answer": {"items":["Lab for neural and battery 493","Lab for turbine and neural 443"],"page":0,"size":20,"totalElements":2,"totalPages":1}
+  },
+  {
+    "case": "search 3",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"battery robotics","term":"Fall 2030"},
+    "status": 200,
+    "answer": {"items":["Lab for battery and genome 21"],"page":0,"size":20,"totalElements":1,"totalPages":1}
+  },
+  {
+    "case": "search 4",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Sophomore","mine":"true","q":"battery"},
+    "status": 200,
+    "answer": {"items":["Lab for battery and genome 21","Lab for neural and battery 493","Lab for turbine and neural 443"],"page":0,"size":20,"totalElements":3,"totalPages":1}
+  },
+  {
+    "case": "search 5",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"neur","term":"Fall 2030"},
+    "status": 200,
+    "answer": {"items":["Lab for battery and genome 21"],"page":0,"size":20,"totalElements":1,"totalPages":1}
+  },
+  {
+    "case": "search 6",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"viion"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search 7",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"climate polymer","term":"Spring 2031"},
+    "status": 200,
+    "answer": {"items":["Study of climate and vision 470","Lab for climate and neural 670"],"page":0,"size":20,"totalElements":2,"totalPages":1}
+  },
+  {
+    "case": "search 8",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Graduate","mine":"true","q":"turbine","term":"Spring 2031"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search 9",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"clima","term":"Spring 2030"},
+    "status": 200,
+    "answer": {"items":["Intro to genome and climate 211","Study of climate and vision 470","Lab for climate and neural 670","Study of climate and climate 489"],"page":0,"size":20,"totalElements":4,"totalPages":1}
+  },
+  {
+    "case": "search 10",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"neral","term":"Spring 2031"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search 11",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Graduate","mine":"true","q":"turbine turbine"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search 12",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Sophomore","mine":"true","q":"vision"},
+    "status": 200,
+    "answer": {"items":["Lab for turbine and vision 374","Intro to genome and climate 211"],"page":0,"size":20,"totalElements":2,"totalPages":1}
+  },
+  {
+    "case": "search 13",
+    "request": "GET /api/v1/listings",
+    "input": {"department":"cise","level":"Senior","mine":"true","q":"clima"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search 14",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Graduate","mine":"true","q":"tubine"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search 15",
+    "request": "GET /api/v1/listings",
+    "input": {"department":"mse","mine":"true","q":"polymer turbine"},
+    "status": 200,
+    "answer": {"items":["Lab for vision and polymer 55","Study of polymer and neural 812","Lab for neural and battery 493"],"page":0,"size":20,"totalElements":3,"totalPages":1}
+  },
+  {
+    "case": "search 16",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Sophomore","mine":"true","q":"polymer"},
+    "status": 200,
+    "answer": {"items":["Study of polymer and neural 812","Lab for neural and battery 493"],"page":0,"size":20,"totalElements":2,"totalPages":1}
+  },
+  {
+    "case": "search 17",
+    "request": "GET /api/v1/listings",
+    "input": {"level":"Senior","mine":"true","q":"neur"},
+    "status": 200,
+    "answer": {"items":["Lab for climate and neural 670","Lab for genome and neural 750"],"page":0,"size":20,"totalElements":2,"totalPages":1}
+  },
+  {
+    "case": "search 18",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"rootics"},
+    "status": 200,
+    "answer": {"items":["Intro to turbine and robotics 790","Intro to genome and robotics 196","Lab for climate and neural 670","Intro to genome and genome 74","Study of climate and climate 489"],"page":0,"size":20,"totalElements":5,"totalPages":1}
+  },
+  {
+    "case": "search 19",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"neural genome"},
+    "status": 200,
+    "answer": {"items":["Lab for genome and neural 750","Lab for battery and genome 21","Intro to genome and climate 211","Intro to genome and robotics 196","Intro to genome and genome 74","Study of polymer and neural 812","Lab for climate and neural 670","Lab for turbine and neural 443","Lab for neural and battery 493"],"page":0,"size":20,"totalElements":9,"totalPages":1}
+  },
+  {
+    "case": "search 20",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"climate"},
+    "status": 200,
+    "answer": {"items":["Intro to climate and vision 250","Intro to genome and climate 211","Study of climate and vision 470","Lab for climate and neural 670","Lab for climate and vision 439","Study of climate and climate 489"],"page":0,"size":20,"totalElements":6,"totalPages":1}
+  },
+  {
+    "case": "search 21",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"polym"},
+    "status": 200,
+    "answer": {"items":["Lab for vision and polymer 55","Study of polymer and neural 812","Lab for neural and battery 493"],"page":0,"size":20,"totalElements":3,"totalPages":1}
+  },
+  {
+    "case": "search 22",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"neral","term":"Summer 2030"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search 23",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"climate polymer"},
+    "status": 200,
+    "answer": {"items":["Intro to climate and vision 250","Intro to genome and climate 211","Study of climate and vision 470","Lab for vision and polymer 55","Study of polymer and neural 812","Lab for climate and neural 670","Lab for climate and vision 439","Study of climate and climate 489","Lab for neural and battery 493"],"page":0,"size":20,"totalElements":9,"totalPages":1}
+  },
+  {
+    "case": "search 24",
+    "request": "GET /api/v1/listings",
+    "input": {"department":"cise","mine":"true","q":"neural","term":"Summer 2030"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search second page",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","page":"1","size":"5"},
+    "status": 200,
+    "answer": {"items":["Study of polymer and neural 812","Lab for climate and neural 670","Lab for turbine and neural 443","Lab for battery and genome 21","Lab for genome and neural 750"],"page":1,"size":5,"totalElements":17,"totalPages":4}
+  },
+  {
+    "case": "search a word nothing has",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"zzyzx"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "search a percent sign",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","q":"%"},
+    "status": 200,
+    "answer": {"items":[],"page":0,"size":20,"totalElements":0,"totalPages":0}
+  },
+  {
+    "case": "share a listing",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to polymer and neural 637","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"bme","natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":" Dr. O'Neil ","applicationDeadline":"2031-08-29","hoursPerWeek":"10","terms":["Spring 2031","Summer 2030","Spring 2030"],"studentLevels":["Freshman"],"phdStudentContact":"  ","prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":null,"website":"http://lab.example.org","facultyMemberEmails":["baseline-cofaculty@test.edu"]},
+    "status": 200,
+    "answer": {"id":"<id>","title":"Intro to polymer and neural 637","description":"Help with genome experiments.\nNo experience needed.","department":{"id":"bme","code":"BME","fullName":"Biomedical Engineering"},"natureOfJob":"Lab Assistant","compensation":"Volunteer","facultyContact":"Dr. O'Neil","phdStudentContact":null,"applicationDeadline":"2031-08-29","hoursPerWeek":"10","prerequisites":"Some <b>text</b> & \"quotes\"","terms":["Spring 2030","Summer 2030","Spring 2031"],"studentLevels":["Freshman"],"applicationRequirements":null,"website":"http://lab.example.org","owner":{"id":"<id>","name":"Test User","email":"baseline-owner@test.edu"},"facultyMembers":[{"id":"<id>","name":"Test User","email":"baseline-cofaculty@test.edu"}],"applicationCount":0,"myApplication":null,"canManage":true,"createdAt":"<time>","updatedAt":"<time>"}
+  },
+  {
+    "case": "delete as co-faculty",
+    "request": "DELETE /api/v1/listings/<id>",
+    "input": null,
+    "status": 403,
+    "answer": {"detail":"Only the listing's owner can delete it.","status":403,"title":"Forbidden","type":"/errors/forbidden","code":"forbidden"}
+  },
+  {
+    "case": "delete as a student",
+    "request": "DELETE /api/v1/listings/<id>",
+    "input": null,
+    "status": 403,
+    "answer": {"detail":"You don't have permission to do that.","status":403,"title":"Forbidden","type":"/errors/forbidden","code":"forbidden"}
+  },
+  {
+    "case": "delete",
+    "request": "DELETE /api/v1/listings/<id>",
+    "input": null,
+    "status": 204,
+    "answer": null
+  },
+  {
+    "case": "read a deleted listing",
+    "request": "GET /api/v1/listings/<id>",
+    "input": null,
+    "status": 404,
+    "answer": {"detail":"Listing not found.","status":404,"title":"Not Found","type":"/errors/not-found","code":"not-found"}
+  },
+  {
+    "case": "edit a deleted listing",
+    "request": "PUT /api/v1/listings/<id>",
+    "input": {"title":"Intro to neural and polymer 677","description":"Help with genome experiments.\nNo experience needed. ","departmentId":"mse","natureOfJob":"Research Assistant","compensation":" $15/hr ","facultyContact":"prof@test.edu","applicationDeadline":"2028-08-23","hoursPerWeek":" up to 20 ","terms":["Spring 2030"],"studentLevels":["Sophomore"],"phdStudentContact":null,"prerequisites":" Some <b>text</b> & \"quotes\" ","applicationRequirements":"  ","website":"https://example.com/lab?a=1","facultyMemberEmails":[]},
+    "status": 404,
+    "answer": {"detail":"Listing not found.","status":404,"title":"Not Found","type":"/errors/not-found","code":"not-found"}
+  },
+  {
+    "case": "delete a deleted listing",
+    "request": "DELETE /api/v1/listings/<id>",
+    "input": null,
+    "status": 404,
+    "answer": {"detail":"Listing not found.","status":404,"title":"Not Found","type":"/errors/not-found","code":"not-found"}
+  },
+  {
+    "case": "delete as an admin",
+    "request": "DELETE /api/v1/listings/<id>",
+    "input": null,
+    "status": 204,
+    "answer": null
+  },
+  {
+    "case": "search after deleting two",
+    "request": "GET /api/v1/listings",
+    "input": {"mine":"true","size":"100"},
+    "status": 200,
+    "answer": {"items":["Intro to climate and vision 250","Intro to genome and climate 211","Intro to turbine and robotics 790","Study of climate and vision 470","Lab for vision and polymer 55","Study of polymer and neural 812","Lab for climate and neural 670","Lab for turbine and neural 443","Lab for battery and genome 21","Lab for genome and neural 750","Intro to genome and robotics 196","Intro to genome and genome 74","Lab for climate and vision 439","Study of climate and climate 489","Lab for neural and battery 493"],"page":0,"size":100,"totalElements":15,"totalPages":1}
+  }
+]

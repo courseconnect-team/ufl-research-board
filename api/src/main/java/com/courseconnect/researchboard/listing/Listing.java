@@ -98,6 +98,20 @@ public class Listing {
 	@Column(name = "deleted_at")
 	private Instant deletedAt;
 
+	/**
+	 * Read-only here, so that saving a listing can't put back an image that was
+	 * replaced meanwhile. ListingRepository.setImageId changes it.
+	 */
+	@Column(name = "image_id", insertable = false, updatable = false)
+	private UUID imageId;
+
+	/**
+	 * Goes up on every text save, so an out-of-date edit can be refused. Not a
+	 * JPA @Version: image changes and deleting mustn't count as text edits.
+	 */
+	@Column(nullable = false)
+	private long version;
+
 	protected Listing() {
 	}
 
@@ -119,8 +133,10 @@ public class Listing {
 		deletedAt = Instant.now();
 	}
 
-	public void touch() {
+	/** Call on every text save, with the row locked (see ListingRepository.lockActive). */
+	public void textSaved() {
 		updatedAt = Instant.now();
+		version++;
 	}
 
 	public UUID getId() {
@@ -245,5 +261,13 @@ public class Listing {
 
 	public Instant getUpdatedAt() {
 		return updatedAt;
+	}
+
+	public UUID getImageId() {
+		return imageId;
+	}
+
+	public long getVersion() {
+		return version;
 	}
 }

@@ -22,14 +22,8 @@ export class ApiError extends Error {
   }
 }
 
-/**
- * fetch wrapper for the Spring Boot API: attaches the signed-in user's
- * Firebase ID token and turns non-2xx responses into ApiError.
- */
-export async function apiFetch<T>(
-  path: string,
-  init: RequestInit = {}
-): Promise<T> {
+/** Attaches the signed-in user's Firebase ID token and turns non-2xx responses into ApiError. */
+async function request(path: string, init: RequestInit = {}): Promise<Response> {
   const headers = new Headers(init.headers);
   const token = await getClientAuth().currentUser?.getIdToken();
   if (token) headers.set('Authorization', `Bearer ${token}`);
@@ -48,7 +42,21 @@ export async function apiFetch<T>(
     }
     throw new ApiError(problem);
   }
+  return res;
+}
 
+/** fetch wrapper for the Spring Boot API's JSON endpoints. */
+export async function apiFetch<T>(path: string, init: RequestInit = {}): Promise<T> {
+  const res = await request(path, init);
   if (res.status === 204) return undefined as T;
   return (await res.json()) as T;
+}
+
+/**
+ * Downloads a listing's image, which the API only gives to signed-in users.
+ * The API sends `Vary: Authorization`, so the browser never reuses a copy it
+ * cached for someone else who signed in here.
+ */
+export async function fetchListingImage(imageId: string, signal: AbortSignal): Promise<Blob> {
+  return (await request(`/listing-images/${encodeURIComponent(imageId)}`, { signal })).blob();
 }

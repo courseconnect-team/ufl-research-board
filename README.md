@@ -23,7 +23,8 @@ All endpoints are under `/api/v1` and need a Firebase ID token (`Authorization: 
 
 | Area | Endpoints |
 |---|---|
-| Listings | `GET /listings?department=&level=&term=&q=&page=&size=`, `GET/PUT/DELETE /listings/{id}`, `POST /listings` (faculty) |
+| Listings | `GET /listings?department=&level=&term=&q=&page=&size=`, `GET/PUT/DELETE /listings/{id}`, `POST /listings` (faculty). `PUT` takes an optional `version` (from the listing you read) and answers `409` `listing-changed` if someone else has saved since |
+| Listing images | `PUT/DELETE /listings/{id}/image` (the listing's faculty; the body is a JPEG or PNG file, at most 2 MB and 8 megapixels), `GET /listing-images/{imageId}` (any signed-in user) |
 | Applications | `POST /listings/{id}/applications` (students, once), `GET /listings/{id}/applications` and `PATCH /applications/{id}/status` (the listing's faculty), `GET /me/applications` |
 | Profile | `GET/PATCH /me` |
 | Faculty approval | `POST/GET /me/faculty-request`, `GET /admin/faculty-requests[?status=]`, `GET /admin/faculty-requests/pending-count`, `POST /admin/faculty-requests/{id}/approve\|deny` |
