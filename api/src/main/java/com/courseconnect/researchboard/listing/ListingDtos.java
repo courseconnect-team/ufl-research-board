@@ -24,7 +24,7 @@ public final class ListingDtos {
 
 	static final String URL_REGEX = "^$|^https?://[\\w.-]+\\.[a-zA-Z]{2,}.*$";
 
-	/** Body of POST and PUT /listings (PUT replaces every field). */
+	/** Body of POST and PUT /listings (PUT replaces every field except the image). */
 	public record ListingRequest(
 			@NotBlank(message = "Title is required.") @Size(max = 200) String title,
 			@NotBlank(message = "Description is required.") @Size(max = 10000) String description,
@@ -41,7 +41,9 @@ public final class ListingDtos {
 			@Size(max = 2000) String applicationRequirements,
 			@Size(max = 2000) @Pattern(regexp = URL_REGEX, message = "Enter a full http(s) URL.") String website,
 			/** Emails of other faculty who can edit this listing and review applicants. */
-			List<@NotBlank String> facultyMemberEmails) {
+			List<@NotBlank String> facultyMemberEmails,
+			/** PUT only: the version being edited. If it's out of date the save is refused; without it, nothing is checked. */
+			Long version) {
 	}
 
 	public record DepartmentRef(String id, String code, String fullName) {
@@ -63,7 +65,7 @@ public final class ListingDtos {
 			String phdStudentContact, LocalDate applicationDeadline, String hoursPerWeek, String prerequisites,
 			List<String> terms, List<String> studentLevels, String applicationRequirements, String website,
 			UserRef owner, List<UserRef> facultyMembers, long applicationCount, MyApplicationRef myApplication,
-			boolean canManage, Instant createdAt, Instant updatedAt) {
+			boolean canManage, Instant createdAt, Instant updatedAt, UUID imageId, long version) {
 
 		static ListingResponse of(Listing l, long applicationCount, MyApplicationRef mine, boolean canManage) {
 			var d = l.getDepartment();
@@ -76,7 +78,8 @@ public final class ListingDtos {
 						.toList(),
 					l.getApplicationRequirements(), l.getWebsite(), UserRef.of(l.getOwner()),
 					l.getFacultyMembers().stream().map(UserRef::of).sorted(Comparator.comparing(UserRef::email)).toList(),
-					applicationCount, mine, canManage, l.getCreatedAt(), l.getUpdatedAt());
+					applicationCount, mine, canManage, l.getCreatedAt(), l.getUpdatedAt(), l.getImageId(),
+					l.getVersion());
 		}
 	}
 

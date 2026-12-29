@@ -10,10 +10,15 @@ import java.util.UUID;
 import org.springframework.data.jpa.domain.Specification;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
+import org.springframework.data.jpa.repository.Lock;
+import org.springframework.data.jpa.repository.Modifying;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
 
 import com.courseconnect.researchboard.common.ApiException;
 import com.courseconnect.researchboard.user.AppUser;
 
+import jakarta.persistence.LockModeType;
 import jakarta.persistence.criteria.CriteriaBuilder;
 import jakarta.persistence.criteria.CriteriaQuery;
 import jakarta.persistence.criteria.Expression;
@@ -31,6 +36,25 @@ public interface ListingRepository extends JpaRepository<Listing, UUID>, JpaSpec
 	default Listing requireActive(UUID id) {
 		return findActive(id).orElseThrow(() -> ApiException.notFound("Listing"));
 	}
+
+	/**
+	 * Locks the listing's row until the transaction ends, so changes to one listing
+	 * happen one after another. Call it before anything else loads the listing in
+	 * the transaction: then the row and its collections are read after the wait,
+	 * and include what the previous transaction saved.
+	 */
+	default Listing lockActive(UUID id) {
+		return lockById(id).filter(l -> !l.isDeleted()).orElseThrow(() -> ApiException.notFound("Listing"));
+	}
+
+	@Lock(LockModeType.PESSIMISTIC_WRITE)
+	@Query("select l from Listing l where l.id = :id")
+	Optional<Listing> lockById(@Param("id") UUID id);
+
+	/** Changes only this column. The Listing in memory keeps its old value until it's refreshed. */
+	@Modifying
+	@Query("update Listing l set l.imageId = :imageId where l.id = :id")
+	void setImageId(@Param("id") UUID id, @Param("imageId") UUID imageId);
 
 	/** How close a search word must be to a word in the text to count as a match (0-1). */
 	double FUZZY_THRESHOLD = 0.5;

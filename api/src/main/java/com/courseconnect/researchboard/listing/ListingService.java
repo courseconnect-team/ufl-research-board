@@ -30,6 +30,8 @@ import com.courseconnect.researchboard.user.AppUser;
 import com.courseconnect.researchboard.user.AppUserRepository;
 import com.courseconnect.researchboard.user.Role;
 
+import jakarta.persistence.EntityManager;
+
 @Service
 public class ListingService {
 
@@ -37,13 +39,17 @@ public class ListingService {
 	private final ApplicationRepository applications;
 	private final DepartmentRepository departments;
 	private final AppUserRepository users;
+	private final ListingImageRepository images;
+	private final EntityManager entityManager;
 
 	ListingService(ListingRepository listings, ApplicationRepository applications, DepartmentRepository departments,
-			AppUserRepository users) {
+			AppUserRepository users, ListingImageRepository images, EntityManager entityManager) {
 		this.listings = listings;
 		this.applications = applications;
 		this.departments = departments;
 		this.users = users;
+		this.images = images;
+		this.entityManager = entityManager;
 	}
 
 	/**
@@ -89,25 +95,79 @@ public class ListingService {
 		return toResponse(listing, me, 0, null);
 	}
 
+	/**
+	 * Locks the listing even when no version is sent, so that two saves at the
+	 * same moment can't mix.
+	 */
 	@Transactional
 	public ListingResponse update(CurrentUser me, UUID id, ListingRequest req) {
-		Listing listing = listings.requireActive(id);
-		if (!listing.canBeManagedBy(me.id(), me.isAdmin())) {
-			throw ApiException.forbidden("Only this listing's faculty can edit it.");
+		Listing listing = lockForEditing(me, id);
+		if (req.version() != null && req.version() != listing.getVersion()) {
+			throw ApiException.conflict("listing-changed",
+					"Someone else changed this listing. Reload to see their changes.");
 		}
 		apply(listing, req);
-		listing.touch();
+		listing.textSaved();
 		return single(listing, me);
 	}
 
 	/** Soft delete; only the owner or an admin (not co-faculty) can delete. */
 	@Transactional
 	public void delete(CurrentUser me, UUID id) {
-		Listing listing = listings.requireActive(id);
+		Listing listing = listings.lockActive(id);
 		if (!me.isAdmin() && !listing.getOwner().getId().equals(me.id())) {
 			throw ApiException.forbidden("Only the listing's owner can delete it.");
 		}
+		changeImage(listing, null);
 		listing.markDeleted();
+	}
+
+	// ---------------------------------------------------------------- image
+
+	@Transactional(readOnly = true)
+	public byte[] image(UUID imageId) {
+		return images.findShown(imageId).orElseThrow(() -> ApiException.notFound("Image")).getData();
+	}
+
+	/** For refusing an upload before reading it. setImage checks again, as this can change meanwhile. */
+	@Transactional(readOnly = true)
+	public void requireCanEdit(CurrentUser me, UUID id) {
+		requireEditor(me, listings.requireActive(id));
+	}
+
+	/** Takes a JPEG from ThumbnailMaker, never the uploaded file itself. */
+	@Transactional
+	public ListingResponse setImage(CurrentUser me, UUID id, byte[] jpeg) {
+		Listing listing = lockForEditing(me, id);
+		changeImage(listing, images.saveAndFlush(new ListingImage(jpeg)).getId());
+		entityManager.refresh(listing);
+		return single(listing, me);
+	}
+
+	@Transactional
+	public void removeImage(CurrentUser me, UUID id) {
+		changeImage(lockForEditing(me, id), null);
+	}
+
+	/** Also deletes the previous image. The listing must be locked. */
+	private void changeImage(Listing listing, UUID newImageId) {
+		UUID previous = listing.getImageId();
+		listings.setImageId(listing.getId(), newImageId);
+		if (previous != null) {
+			images.remove(previous);
+		}
+	}
+
+	private Listing lockForEditing(CurrentUser me, UUID id) {
+		Listing listing = listings.lockActive(id);
+		requireEditor(me, listing);
+		return listing;
+	}
+
+	private static void requireEditor(CurrentUser me, Listing listing) {
+		if (!listing.canBeManagedBy(me.id(), me.isAdmin())) {
+			throw ApiException.forbidden("Only this listing's faculty can edit it.");
+		}
 	}
 
 	private ListingResponse single(Listing listing, CurrentUser me) {
